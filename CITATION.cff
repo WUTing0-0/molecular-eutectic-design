@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the archived software version used in your analysis."
+type: software
+title: "Molecular eutectic design: Molecular partner selection and liquid-range analysis"
+authors:
+  - family-names: Wu
+    given-names: Ting
+version: "v1.0.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25591379"
+repository-code: "https://github.com/WUTing0-0/molecular-eutectic-design"
+url: "https://zenodo.org/records/25591379"
+commit: "c3ed8250b591e5f82e36a80aef35c9006b8c2556"

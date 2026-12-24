@@ -1,5 +1,11 @@
 # Molecular eutectic design
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25591379.svg)](https://doi.org/10.5281/zenodo.25591379)
+
+**Software citation**
+
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25591379
+
 Reproducibility companion for *When Can Pure-Component Properties Rank Molecular Partners by Liquid Composition Range?*
 
 Hold component A fixed, replace B with C and ask which mixture has the larger liquidus-defined composition range at the operating temperature. This repository contains the portable paper analysis, frozen intermediate results, figure source data and a small thermodynamics module.
