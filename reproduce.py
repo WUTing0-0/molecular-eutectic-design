@@ -226,3 +226,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import sys, subprocess
+    from pathlib import Path
+    subprocess.run([sys.executable, str(Path(__file__).with_name('updated_figures.py'))], check=True)

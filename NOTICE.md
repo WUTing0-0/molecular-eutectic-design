@@ -16,3 +16,7 @@ This repository is provided for research reproduction. Copyright in original pro
 - Python packages are installed separately with their own licenses. This archive contains no unpublished manuscript, correspondence, credentials or raw laboratory notebook.
 
 For the physical calculations from scratch, obtain source records under their terms, reconstruct the pure-component register with transition corrections, reproduce molecular mapping and model versions, and generate liquidus profiles and counterfactual boundaries. The public numerical contract starts after these steps. No endorsement by any original source is implied.
+
+## Additional derived records in v1.1.0
+
+The P184 subset contains computed shifts, equilibrium-model predictions, comparative decisions, uncertainty scenarios and bibliographic identifiers. Consult the DOI fields in updated/sources.csv and the screening records for underlying measurements. Values are processed contrasts across partners or model outputs. The previous Figure 5 is now Figure S1. We excluded the individual fusion registry, digitized source tables, model weights, group parameters, input geometries, surfaces, and manuscript files from the additions. These exclusions also apply to material used to generate additional COSMO-SAC predictions. This update grants no new license to third-party material. The permissions stated above continue to apply.

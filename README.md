@@ -1,18 +1,20 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25591379.svg)](https://doi.org/10.5281/zenodo.25591379)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25612323.svg)](https://doi.org/10.5281/zenodo.25612323)
 
 **Software citation**
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25591379
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25612323
 
-Reproducibility companion for *When Can Pure-Component Properties Rank Molecular Partners by Liquid Composition Range?*
+Reproducibility companion for *When Can Melting Properties Guide Partner Selection in Binary Liquid Mixtures?*
+
+**v1.1.0 (P184)** adds a fixed-component bootstrap, structural contrasts and paired recommendation checks. The single command below first rebuilds the original results and then produces the current figures in `results/P184/`. Use this subdirectory for the revised manuscript. The [original v1.0.0](https://doi.org/10.5281/zenodo.25591379) remains available.
 
 Hold component A fixed, replace B with C and ask which mixture has the larger liquidus-defined composition range at the operating temperature. This repository contains the portable paper analysis, frozen intermediate results, figure source data and a small thermodynamics module.
 
 ## Run locally
 
-Use Python 3.12 in a fresh environment. After downloading and unpacking the [versioned ZIP](https://github.com/WUTing0-0/molecular-eutectic-design/archive/refs/tags/v1.0.0.zip), open a terminal inside the extracted directory.
+Use Python 3.12 in a fresh environment. After downloading and unpacking the [versioned ZIP](https://github.com/WUTing0-0/molecular-eutectic-design/archive/refs/tags/v1.1.0.zip), open a terminal inside the extracted directory.
 
 Windows PowerShell
 
@@ -57,4 +59,4 @@ The code recalculates the ideal ranking and stress intervals from dimensionless 
 
 ## 中文说明
 
-在解压目录运行上面的命令即可生成正文三张表、五张图和目录图。程序会校验数据文件并核查关键数字。输入包含冻结的物理模型输出和实验曲线派生量。运行不需要原项目硬盘、服务器或商业软件。重新生成第三方模型输出或从原始文献重建数据集需要另行取得相应资源。
+在解压目录运行上面的命令即可生成原始结果及新版图表，修订稿对应 results/P184 文件夹。程序会校验数据文件并核查关键数字。输入包含冻结的物理模型输出和实验曲线派生量。运行不需要原项目硬盘、服务器或商业软件。重新生成第三方模型输出或从原始文献重建数据集需要另行取得相应资源。

@@ -24,3 +24,13 @@ For each held-out record, exclude every record with any shared molecule or eithe
 For numerical ties use a tolerance of 1e-8. The overlap rule compares the extreme capped saturation compositions for the two partners. Incorrect choices lose the absolute observed difference, ties lose half, and correct decisions lose zero. Resample retained components as clusters 5,000 times for Table 1. The effective number of independent sources is much smaller than the row count.
 
 The width evaluated against measured profiles is a sum over the common sampled range. The computational library uses the longest continuous stable span. The external solubility check evaluates one crossing only. Do not pool these outcomes.
+
+## P184 revised paper
+
+Files in updated/ are checked against their own SHA256SUMS. The legacy Figure 5 corresponds to S1. Revised figures 1, 4, 5, S2 and S3 are assembled by updated_figures.py after reproduce.py. Figures 2, 3 and S1 use the archived renderer. Figure labels and selected annotations include fixed reported summaries. Run updated/P184verify.py for the numerical checks. Use plain Python without -O.
+
+- P168all and P182clip supply source-specific changes (obs), alternative melting temperatures (T0,T1 in K), ideal saturation differences (Sat), predicted differences (u2) and measured-span versus full-axis checks. The orientated gain favors the lower-melting partner when positive.
+- P175offers indexes the recommendation by fixed component a, temperature T and pool. C uses the common interval, Rank the learned ordering. Filter by issue then known before counting validated. Selection begins from frozen choices. P177cross and P177paired are regenerated in results/P184.
+- P181abs stores four-state root predictions and measured mole-fraction differences. A is fixed, B changes to C. same=1 means the saturating species remains fixed. H, S and U denote HANNA, COSMO-SAC and modified UNIFAC 2.0. src0 and src1 identify fusion sources. P181stress varies the reference inputs. The scenarios reuse measurements.
+- sources.csv links the directed branch comparisons to their papers. Direct uses matching temperatures. Expanded includes interpolated data and overlaps direct. P181transfer uses reference observations, separate from absolute prediction. P183 files report the model-specific and matched statistics, the 50 °C comparison and the three nitrile series. The predictions do not certify miscibility.
+- The P184 archive starts from derived endpoints. It does not distribute source property compilations or reconstruct upstream quantum calculations and learned models.
