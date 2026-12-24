@@ -1,0 +1,18 @@
+# Source and rights notes
+
+This repository is provided for research reproduction. Copyright in original project code and derived tables remains with the respective authors. No blanket open-source or third-party data license is asserted. Contact the repository owner for permissions beyond reproduction. The terms attached to individual source materials remain applicable.
+
+## Public inputs and attribution
+
+- Figure 1 liquidus coordinates for menthol and cyclohexanecarboxylic acid are adapted from [Alhadid, Mokrushina and Minceva, Molecules 2020, 25, 1077](https://doi.org/10.3390/molecules25051077), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The extract uses the menthol axis and kelvin. Lines and crossings are interpolations. The registry fusion inputs are the study baseline.
+- The empirical analysis uses thermophysical observations reported by the papers identified in the DOI columns and indexed through [NIST ThermoML](https://www.nist.gov/mml/acmd/trc/thermoml). Source documents, bulk XML, publisher spreadsheets and original full phase tables are excluded. The release includes derived contrasts, computed intermediates and selected figure coordinates.
+- Figure 5 uses interpolated values derived from [Daneshfar et al.](https://doi.org/10.1016/j.fluid.2011.09.033) and width differences calculated from [Del Barrio et al.](https://doi.org/10.1016/j.tca.2015.12.010). The comparison L-malic acid study is [Kai et al.](https://doi.org/10.1016/j.fluid.2013.10.011). The source papers retain their respective rights.
+
+## Model boundaries
+
+- [Modified UNIFAC 2.0](https://doi.org/10.1021/acs.iecr.5c00077) supplies the U2 predictions. The publisher supplements checked on Figshare, including [s005](https://doi.org/10.1021/acs.iecr.5c00077.s005), carry [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This release omits their parameter files, software and group definitions. Review supplement-specific terms before regeneration or commercial use.
+- [HANNA](https://github.com/marco-hoffmann/HANNA) lists an MIT license. No third-party code, weights or pretrained molecular encoders are bundled. See the [model paper](https://doi.org/10.1038/s41467-026-71430-y) and check separate asset terms before using them.
+- [COSMO-SAC](https://doi.org/10.1021/ie001047w) contributes modeled edge positions. The local NIST reference implementation carries a permissive notice. This does not establish rights to redistribute quantum surfaces, structure libraries or proprietary tools. All are excluded.
+- Python packages are installed separately with their own licenses. This archive contains no unpublished manuscript, correspondence, credentials or raw laboratory notebook.
+
+For the physical calculations from scratch, obtain source records under their terms, reconstruct the pure-component register with transition corrections, reproduce molecular mapping and model versions, and generate liquidus profiles and counterfactual boundaries. The public numerical contract starts after these steps. No endorsement by any original source is implied.

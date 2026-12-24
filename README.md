@@ -1,0 +1,54 @@
+# Molecular eutectic design
+
+Reproducibility companion for *When Can Pure-Component Properties Rank Molecular Partners by Liquid Composition Range?*
+
+Hold component A fixed, replace B with C and ask which mixture has the larger liquidus-defined composition range at the operating temperature. This repository contains the portable paper analysis, frozen intermediate results, figure source data and a small thermodynamics module.
+
+## Run locally
+
+Use Python 3.12 in a fresh environment. After downloading and unpacking the [versioned ZIP](https://github.com/WUTing0-0/molecular-eutectic-design/archive/refs/tags/v1.0.0.zip), open a terminal inside the extracted directory.
+
+Windows PowerShell
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest
+.\.venv\Scripts\python.exe reproduce.py
+```
+
+Linux and macOS
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m unittest
+.venv/bin/python reproduce.py
+```
+
+The analysis runs offline on CPU after dependency installation. No account, external model, GPU or local project directory is required. Output goes to `results/` alongside the script. A failed checksum or numerical audit stops the run. Figure typography can differ across platforms.
+
+## Outputs
+
+| Output | Content |
+|---|---|
+| Table1.csv | Selection of a cutoff after excluding shared molecules and publications, partner bootstrap, coverage subsets |
+| Table2.csv | Five routing rules, scores and numbers of routed conditions |
+| Table3.csv | Four strategies, loss, high-loss counts and median of archived benchmark times |
+| Figure1–Figure5, TOC | PDF and PNG graphics |
+| contributions.csv | Counterfactual boundary decomposition with both exchange orders |
+| decisions.csv | Per-comparison choices and cutoffs |
+
+The main analysis contains 11,322 comparisons across nine temperatures. The 3,054 measured contrasts with absolute width change at least 0.05 yield scores of 91.55% for saturation, 93.83% for full modified UNIFAC 2.0, 94.55% for resolving ties and 94.76% for overlapping uncertainty ranges. Ties receive half credit. Loss is evaluated across all conditions. Repeated temperatures share experimental curves.
+
+## Scope
+
+The code recalculates the ideal ranking and stress intervals from dimensionless solid references, reselects cutoffs, scores strategies, decomposes computed edges, checks external solubility rankings and rebuilds the main tables and graphics. The archived runs supply physical model outputs, experimental contrasts, stress counts and timings. The run does not refit HANNA, generate COSMO surfaces, infer U2 parameters, rerun the large physical benchmark or reconstruct the source XML database. Its elapsed time is unrelated to the reported benchmark times.
+
+`equilibrium.py` provides independent building blocks for new inputs, including solid references, saturation ranges, SLE crossings and a discrete stability hull for a supplied liquid free energy. See `test_equilibrium.py`. A liquidus interval alone cannot establish liquid miscibility, long-term stability or DES formation.
+
+[Data dictionary and provenance](DATA.md) · [Rights and third-party sources](NOTICE.md)
+
+## 中文说明
+
+在解压目录运行上面的命令即可生成正文三张表、五张图和目录图。程序会校验数据文件并核查关键数字。输入包含冻结的物理模型输出和实验曲线派生量。运行不需要原项目硬盘、服务器或商业软件。重新生成第三方模型输出或从原始文献重建数据集需要另行取得相应资源。
