@@ -1,14 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25612323.svg)](https://doi.org/10.5281/zenodo.25612323)
+**v1.2.0 | P292** — Run **python p292/replay.py** for paired-window, four-state and temperature-dependent selection statistics. See [definitions and limits](p292/README.md). Cite Ting Wu, Molecular eutectic design, [v1.2.0](https://github.com/WUTing0-0/molecular-eutectic-design/tree/v1.2.0).
 
-**Software citation**
-
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25612323
+## Historical analyses
 
 Reproducibility companion for *When Can Melting Properties Guide Partner Selection in Binary Liquid Mixtures?*
 
-**v1.1.0 (P184)** adds a fixed-component bootstrap, structural contrasts and paired recommendation checks. The single command below first rebuilds the original results and then produces the current figures in `results/P184/`. Use this subdirectory for the revised manuscript. The [original v1.0.0](https://doi.org/10.5281/zenodo.25591379) remains available.
+**v1.1.0 (P184)** adds a fixed-component bootstrap, structural contrasts and paired recommendation checks. The single command below first rebuilds the original results and then produces the current figures in `results/P184/`. These results refer to P184 only. The [original v1.0.0](https://doi.org/10.5281/zenodo.25591379) remains available.
 
 Hold component A fixed, replace B with C and ask which mixture has the larger liquidus-defined composition range at the operating temperature. This repository contains the portable paper analysis, frozen intermediate results, figure source data and a small thermodynamics module.
 
