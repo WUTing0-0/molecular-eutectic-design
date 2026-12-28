@@ -1,6 +1,14 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724367.svg)](https://doi.org/10.5281/zenodo.25724367)
+**v1.3.0** — Use the pinned requirements and run the following from the repository root (without Python optimization).
+
+    python p292/replay.py
+    python p294/replay_checks.py
+    python p294/solvent.py
+
+The second command checks repeated sources, equal weighting, selection rules and cutoff sensitivity. The third checks a separate phenolic O-methylation example. See [inputs and definitions](p294/README.txt) and [scope](NOTICE.md). These commands reproduce derived statistics, not raw experimental extraction or model training.
+
+## Earlier release
 
 Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25724367
 

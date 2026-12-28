@@ -20,3 +20,7 @@ For the physical calculations from scratch, obtain source records under their te
 ## Additional derived records in v1.1.0
 
 The P184 subset contains computed shifts, equilibrium-model predictions, comparative decisions, uncertainty scenarios and bibliographic identifiers. Consult the DOI fields in updated/sources.csv and the screening records for underlying measurements. Values are processed contrasts across partners or model outputs. The previous Figure 5 is now Figure S1. We excluded the individual fusion registry, digitized source tables, model weights, group parameters, input geometries, surfaces, and manuscript files from the additions. These exclusions also apply to material used to generate additional COSMO-SAC predictions. This update grants no new license to third-party material. The permissions stated above continue to apply.
+
+## v1.3.0
+
+The p294 additions contain author analysis scripts, processed comparisons and calculated contrasts only. See p294/README.txt for source attribution, identifiers and limitations. The original research reproduction terms above continue to apply. This version excludes third-party publication files and raw measurement tables.
