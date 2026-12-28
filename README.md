@@ -1,5 +1,9 @@
 # Molecular eutectic design
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724765.svg)](https://doi.org/10.5281/zenodo.25724765)
+
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25724765
+
 **v1.3.0** — Use the pinned requirements and run the following from the repository root (without Python optimization).
 
     python p292/replay.py
