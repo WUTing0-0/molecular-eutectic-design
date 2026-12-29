@@ -64,3 +64,8 @@ The project terms apply to the added analysis code and original derived checks. 
 ## Version 1.14.0
 
 The project terms cover the original code and derived sensitivity results. Sources of numerical parameters and the scope of each comparison are listed in p321/README.md. The published thermophysical constants used for these calculations remain attributable to their respective authors. NIST SRD 69 and ThermoML are cited as numerical references. No new literature tables, copyrighted figures, article PDFs or software weights are redistributed. Existing source-specific conditions remain in force.
+
+
+## Version 1.15.0
+
+Original analysis scripts and derived comparisons use the project terms. FOLLOWUP.md and EXTENSION.md give article, thesis and ThermoML attributions and explain transformations. No source PDFs, XML archives, third-party image files or model weights are included in this update. Existing third-party terms continue to apply.

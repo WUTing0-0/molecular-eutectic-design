@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25759012.svg)](https://doi.org/10.5281/zenodo.25759012)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25764667.svg)](https://doi.org/10.5281/zenodo.25764667)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.14.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25759012
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.15.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25764667
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these 36 commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these 41 commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -44,8 +44,15 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python temp_filter.py
     python resolution.py
     python thermal_review.py
+    python followup.py
+    python branch_check.py
+    python threshold_replay.py
+    python agreement.py
+    python external_check.py
 
-Version 1.14.0 adds the sign audit and a [thermal reference analysis](p321/README.md). The 9 cases from the original common perturbations are a selected subset. Substituting published thermal inputs and including the original bounds retains 7. Applying additional margins to every input set retains 5, with one comparison outside temperature coverage. All five positive temperature points in the fixed 11-point calorimetry control share one acid substitution. Restoring all salicylic acid fusion pairs leaves none. These sensitivity analyses do not supply additional experimental replicates.
+Version 1.15.0 incorporates [Sections S25 and S26](FOLLOWUP.md) and the [matched comparison audit](EXTENSION.md). The updated thermal analysis retains 4 of the original 9 comparisons under the wider input margins after adding ref 16. Use followup.py and branch_check.py for the updated numbers and threshold_replay.py for Figure 4D. The two final scripts distinguish experimental ordering from model attribution and check additional fixed-partner examples.
+
+The earlier version 1.14.0 adds the sign audit and a [thermal reference analysis](p321/README.md). The 9 cases from the original common perturbations are a selected subset. Substituting published thermal inputs and including the original bounds retains 7. Applying additional margins to every input set retains 5, with one comparison outside temperature coverage. All five positive temperature points in the fixed 11-point calorimetry control share one acid substitution. Restoring all salicylic acid fusion pairs leaves none. These sensitivity analyses do not supply additional experimental replicates.
 
 Version 1.13.0 adds [robustness and external controls](p319/README.md). Reproduce the midpoint, source and temperature-span checks, then assess three acid substitutions with lovastatin and seven aqueous solutes with independently measured water activities. These external series do not change the original cohort sizes.
 
