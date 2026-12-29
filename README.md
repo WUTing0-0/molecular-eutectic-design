@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25750993.svg)](https://doi.org/10.5281/zenodo.25750993)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25752681.svg)](https://doi.org/10.5281/zenodo.25752681)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.9.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25750993
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.10.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25752681
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these twenty-six commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these twenty-eight commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -34,6 +34,10 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p312/solvents.py
     python p312/paired.py
     python p312/verify.py
+    python p313/manuscript_check.py
+    python p314/replay.py
+
+Version 1.10.0 adds the manuscript audit and a test of both liquidus limits before and after replacement. See the [paired-branch protocol and sources](p314/README.md). The temperature grids are repeated measurements on the same systems. The nominal signs and the sensitivity tests answer different questions.
 
 Version 1.9.0 adds a joint sensitivity audit, the distinction between changes in solubility order and in liquid contribution, and matched solvent contrasts with molecular descriptors. The saturation tests evaluate signs inferred from measurements. They do not identify a causal functional group. See [P311 checks and plots](p311/README.md) and [P312 analysis](p312/README.md). The scripts regenerate derived tables in place. Use a fresh extraction to reproduce them.
 

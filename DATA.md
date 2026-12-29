@@ -47,3 +47,6 @@ The project terms apply to the new analysis code. The BigSolDB 2.2 derivatives i
 
 ## Additions in version 1.9.0
 The project terms apply to the new analysis and plotting code and to the derived window evaluations. The saturation-derived tables in p311 and p312, including molecular descriptors and study identifiers derived from BigSolDB 2.2, retain CC BY 4.0. See p310/README.md, p311/README.md and p312/README.md for source links, attribution, changes and limitations. No original publication tables, unpublished measurements, model weights or journal PDFs are included in these additions.
+
+## Additions in version 1.10.0
+The project notice covers the P313 and P314 scripts and original derived analyses. See p314/README.md and the row-level DOI columns for the sources and transformations. The new files omit original measurement tables, journal PDFs, protected parameter files and model weights. The pre-existing third-party attributions and terms are unchanged.
