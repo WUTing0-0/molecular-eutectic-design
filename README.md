@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754223.svg)](https://doi.org/10.5281/zenodo.25754223)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755313.svg)](https://doi.org/10.5281/zenodo.25755313)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.11.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25754223
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.12.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25755313
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these thirty commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these 31 commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -38,6 +38,9 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p314/replay.py
     python p315/paired_review.py
     python p316/audit.py
+    python boundary_test.py
+
+Version 1.12.0 adds a [partial compensation analysis and a same-scale endpoint test](p317/README.md). Nine of 78 branch comparisons preserve saturation order while showing partial compensation across the tested bounds. In a separate set the three models jointly reproduce the inferred sign in 7 of 38 comparisons. The two tests have different samples. See Fig4C.csv, endpoint_replay.csv and the optional figure scripts in p317/.
 
 Version 1.11.0 adds [branch sensitivity checks](p315/README.md) and [sign and source audits](p316/README.md). A zero term makes one cross-scale classification indeterminate. The three models agree with the inferred signs in 6 of 37 classifiable contrasts. Correcting 699 floating-point ties leaves the reported temperature comparison unchanged. See the individual protocols for inputs and limits.
 

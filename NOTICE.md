@@ -51,3 +51,7 @@ The project notice covers the P313 and P314 scripts and original derived analyse
 
 ## Additions in version 1.11.0
 The project terms cover the new analysis code, derived displacement estimates, bracket tests and sign diagnostics. See p315/README.md, p315/source_index.csv, p316/README.md and p316/omitted_sources.csv for provenance, changes and exclusions. Earlier third-party terms and attributions are unchanged. No journal PDFs, original measurement tables, proprietary parameters or model weights are added.
+
+## Version 1.12.0
+
+The new scripts, bounds and endpoint summaries follow the research reproduction terms above. The tables contain derived comparisons, component identifiers and model outcomes. The numerical inputs were already summarized in p292 and p315. Source DOIs are given in Fig4C.csv and p315/source_index.csv. Graphical abstract limits are interpolations of Abranches et al., https://doi.org/10.1021/acs.jpcb.0c02386. No publication PDFs, original phase tables, third-party model parameters or weights are included. BigSolDB 2.2 derivatives retain their attribution and license. No change to the terms of earlier versions is intended.
