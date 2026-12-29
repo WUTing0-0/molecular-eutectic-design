@@ -1,0 +1,2907 @@
+id,temp,status
+0,0,full common span
+0,10,full common span
+0,20,full common span
+0,25,full common span
+0,30,full common span
+0,40,full common span
+0,50,full common span
+0,60,full common span
+1,10,full common span
+1,20,full common span
+1,25,full common span
+1,30,full common span
+1,40,full common span
+1,50,full common span
+1,60,full common span
+2,20,full common span
+2,25,full common span
+2,30,full common span
+2,40,full common span
+2,50,full common span
+2,60,full common span
+3,10,full common span
+3,20,full common span
+3,25,full common span
+3,30,full common span
+3,40,full common span
+3,50,full common span
+3,60,full common span
+4,20,full common span
+4,25,full common span
+4,30,full common span
+4,40,full common span
+4,50,full common span
+4,60,full common span
+6,20,full common span
+6,25,full common span
+6,30,full common span
+6,40,full common span
+6,50,full common span
+6,60,full common span
+13,20,full common span
+13,25,full common span
+13,30,full common span
+13,40,full common span
+13,50,full common span
+13,60,full common span
+15,60,full common span
+18,60,full common span
+20,60,full common span
+22,50,full common span
+22,60,full common span
+23,50,full common span
+23,60,full common span
+24,60,full common span
+25,50,full common span
+25,60,full common span
+30,50,full common span
+30,60,full common span
+32,50,full common span
+32,60,full common span
+33,60,full common span
+35,60,full common span
+36,25,full common span
+36,30,full common span
+36,40,full common span
+36,50,full common span
+36,60,full common span
+37,10,full common span
+37,20,full common span
+37,25,full common span
+37,30,full common span
+37,40,full common span
+37,50,full common span
+37,60,full common span
+38,25,full common span
+38,30,full common span
+38,40,full common span
+38,50,full common span
+38,60,full common span
+43,-10,zero width
+77,-10,zero width
+77,30,full common span
+77,40,full common span
+77,50,full common span
+77,60,full common span
+78,-10,zero width
+78,30,full common span
+78,40,full common span
+78,50,full common span
+78,60,full common span
+79,30,full common span
+79,40,full common span
+79,50,full common span
+79,60,full common span
+81,60,full common span
+83,50,full common span
+83,60,full common span
+86,30,full common span
+86,40,full common span
+86,50,full common span
+86,60,full common span
+87,60,full common span
+88,50,full common span
+88,60,full common span
+98,60,full common span
+101,60,full common span
+103,60,full common span
+104,60,full common span
+113,50,full common span
+113,60,full common span
+114,60,full common span
+116,50,full common span
+116,60,full common span
+126,60,full common span
+127,50,full common span
+127,60,full common span
+128,30,full common span
+128,40,full common span
+128,50,full common span
+128,60,full common span
+129,60,full common span
+130,60,full common span
+131,50,full common span
+131,60,full common span
+132,20,zero width
+132,25,zero width
+132,30,zero width
+132,40,zero width
+132,50,zero width
+134,-10,zero width
+134,0,zero width
+134,10,zero width
+134,20,zero width
+134,60,full common span
+135,20,zero width
+135,25,zero width
+135,30,zero width
+135,40,zero width
+135,60,full common span
+136,10,full common span
+136,20,full common span
+136,25,full common span
+136,30,full common span
+136,40,full common span
+136,50,full common span
+136,60,full common span
+137,10,full common span
+137,20,full common span
+137,25,full common span
+137,30,full common span
+137,40,full common span
+137,50,full common span
+137,60,full common span
+138,10,full common span
+138,20,full common span
+138,25,full common span
+138,30,full common span
+138,40,full common span
+138,50,full common span
+138,60,full common span
+139,10,full common span
+139,20,full common span
+139,25,full common span
+139,30,full common span
+139,40,full common span
+139,50,full common span
+139,60,full common span
+140,10,full common span
+140,20,full common span
+140,25,full common span
+140,30,full common span
+140,40,full common span
+140,50,full common span
+140,60,full common span
+141,10,full common span
+141,20,full common span
+141,25,full common span
+141,30,full common span
+141,40,full common span
+141,50,full common span
+141,60,full common span
+142,0,full common span
+142,10,full common span
+142,20,full common span
+142,25,full common span
+142,30,full common span
+142,40,full common span
+142,50,full common span
+142,60,full common span
+143,0,full common span
+143,10,full common span
+143,20,full common span
+143,25,full common span
+143,30,full common span
+143,40,full common span
+143,50,full common span
+143,60,full common span
+144,10,full common span
+144,20,full common span
+144,25,full common span
+144,30,full common span
+144,40,full common span
+144,50,full common span
+144,60,full common span
+145,0,full common span
+145,10,full common span
+145,20,full common span
+145,25,full common span
+145,30,full common span
+145,40,full common span
+145,50,full common span
+145,60,full common span
+146,0,full common span
+146,10,full common span
+146,20,full common span
+146,25,full common span
+146,30,full common span
+146,40,full common span
+146,50,full common span
+146,60,full common span
+147,10,full common span
+147,20,full common span
+147,25,full common span
+147,30,full common span
+147,40,full common span
+147,50,full common span
+147,60,full common span
+148,10,full common span
+148,20,full common span
+148,25,full common span
+148,30,full common span
+148,40,full common span
+148,50,full common span
+148,60,full common span
+153,10,full common span
+153,20,full common span
+153,25,full common span
+153,30,full common span
+153,40,full common span
+153,50,full common span
+153,60,full common span
+154,10,full common span
+154,20,full common span
+154,25,full common span
+154,30,full common span
+154,40,full common span
+154,50,full common span
+154,60,full common span
+168,40,full common span
+168,50,full common span
+168,60,full common span
+169,40,full common span
+169,50,full common span
+169,60,full common span
+172,30,full common span
+172,40,full common span
+172,50,full common span
+172,60,full common span
+175,60,full common span
+185,60,full common span
+186,60,full common span
+203,50,full common span
+203,60,full common span
+204,50,full common span
+204,60,full common span
+215,50,full common span
+215,60,full common span
+216,40,full common span
+216,50,full common span
+216,60,full common span
+217,50,full common span
+217,60,full common span
+219,50,full common span
+219,60,full common span
+220,50,full common span
+220,60,full common span
+221,50,full common span
+221,60,full common span
+223,50,full common span
+223,60,full common span
+231,40,full common span
+231,50,full common span
+231,60,full common span
+232,40,full common span
+232,50,full common span
+232,60,full common span
+233,40,full common span
+233,50,full common span
+233,60,full common span
+234,40,full common span
+234,50,full common span
+234,60,full common span
+236,40,full common span
+236,50,full common span
+236,60,full common span
+253,-10,zero width
+253,0,zero width
+253,10,zero width
+253,20,zero width
+253,25,zero width
+253,30,zero width
+255,-10,zero width
+255,0,zero width
+255,10,zero width
+255,20,zero width
+255,25,zero width
+255,30,zero width
+258,-10,zero width
+258,0,zero width
+258,10,zero width
+258,20,zero width
+258,25,zero width
+259,-10,zero width
+259,0,zero width
+259,10,zero width
+259,20,zero width
+259,25,zero width
+262,-10,zero width
+262,0,zero width
+262,10,zero width
+262,20,zero width
+262,25,zero width
+262,30,zero width
+263,-10,zero width
+263,0,zero width
+263,10,zero width
+263,20,zero width
+263,25,zero width
+263,30,zero width
+264,-10,zero width
+264,0,zero width
+264,10,zero width
+264,20,zero width
+264,25,zero width
+264,30,zero width
+265,-10,zero width
+265,0,zero width
+265,10,zero width
+265,20,zero width
+265,25,zero width
+266,-10,zero width
+266,0,zero width
+266,10,zero width
+266,20,zero width
+267,-10,zero width
+267,0,zero width
+267,10,zero width
+267,20,zero width
+267,25,zero width
+267,30,zero width
+267,60,full common span
+269,-10,zero width
+269,0,zero width
+269,10,zero width
+269,20,zero width
+269,25,zero width
+269,60,full common span
+272,-10,zero width
+272,0,zero width
+272,10,zero width
+272,20,zero width
+272,25,zero width
+272,60,full common span
+273,-10,zero width
+273,0,zero width
+273,10,zero width
+273,20,zero width
+273,25,zero width
+273,60,full common span
+276,-10,zero width
+276,0,zero width
+276,10,zero width
+276,20,zero width
+276,25,zero width
+276,60,full common span
+277,-10,zero width
+277,0,zero width
+277,10,zero width
+277,20,zero width
+277,25,zero width
+277,30,zero width
+277,60,full common span
+278,-10,zero width
+278,0,zero width
+278,10,zero width
+278,20,zero width
+278,25,zero width
+278,30,zero width
+278,60,full common span
+279,-10,zero width
+279,0,zero width
+279,10,zero width
+279,20,zero width
+279,25,zero width
+279,60,full common span
+280,-10,zero width
+280,0,zero width
+280,10,zero width
+280,20,zero width
+280,60,full common span
+281,-10,zero width
+281,0,zero width
+281,10,zero width
+281,20,zero width
+281,25,zero width
+282,20,zero width
+282,25,zero width
+282,30,zero width
+283,-10,zero width
+283,0,zero width
+283,10,zero width
+283,20,zero width
+283,25,zero width
+283,30,zero width
+284,-10,zero width
+284,0,zero width
+284,10,zero width
+284,20,zero width
+284,25,zero width
+284,30,zero width
+285,0,zero width
+285,10,zero width
+285,20,zero width
+285,25,zero width
+286,0,zero width
+286,10,zero width
+286,20,zero width
+286,25,zero width
+289,20,zero width
+289,25,zero width
+289,30,zero width
+290,20,zero width
+290,25,zero width
+290,30,zero width
+291,20,zero width
+291,25,zero width
+291,30,zero width
+292,0,zero width
+292,10,zero width
+292,20,zero width
+292,25,zero width
+293,0,zero width
+293,10,zero width
+293,20,zero width
+294,-10,zero width
+294,0,zero width
+294,10,zero width
+294,20,zero width
+294,25,zero width
+297,-10,zero width
+297,0,zero width
+297,10,zero width
+297,20,zero width
+297,25,zero width
+298,-10,zero width
+298,0,zero width
+298,10,zero width
+298,20,zero width
+298,25,zero width
+301,-10,zero width
+301,0,zero width
+301,10,zero width
+301,20,zero width
+301,25,zero width
+302,-10,zero width
+302,0,zero width
+302,10,zero width
+302,20,zero width
+302,25,zero width
+303,-10,zero width
+303,0,zero width
+303,10,zero width
+303,20,zero width
+303,25,zero width
+304,-10,zero width
+304,0,zero width
+304,10,zero width
+304,20,zero width
+304,25,zero width
+305,-10,zero width
+305,0,zero width
+305,10,zero width
+305,20,zero width
+306,-10,zero width
+306,0,zero width
+306,10,zero width
+306,20,zero width
+306,25,zero width
+306,30,zero width
+307,-10,zero width
+307,0,zero width
+307,10,zero width
+307,20,zero width
+307,25,zero width
+307,30,zero width
+308,0,zero width
+308,10,zero width
+308,20,zero width
+308,25,zero width
+309,0,zero width
+309,10,zero width
+309,20,zero width
+309,25,zero width
+315,0,zero width
+315,10,zero width
+315,20,zero width
+315,25,zero width
+316,0,zero width
+316,10,zero width
+316,20,zero width
+318,-10,zero width
+318,0,zero width
+318,10,zero width
+318,20,zero width
+318,25,zero width
+319,-10,zero width
+319,0,zero width
+319,10,zero width
+319,20,zero width
+319,25,zero width
+322,-10,zero width
+322,0,zero width
+322,10,zero width
+322,20,zero width
+322,25,zero width
+322,30,zero width
+323,-10,zero width
+323,0,zero width
+323,10,zero width
+323,20,zero width
+323,25,zero width
+323,30,zero width
+324,-10,zero width
+324,0,zero width
+324,10,zero width
+324,20,zero width
+324,25,zero width
+324,30,zero width
+325,-10,zero width
+325,0,zero width
+325,10,zero width
+325,20,zero width
+325,25,zero width
+326,-10,zero width
+326,0,zero width
+326,10,zero width
+326,20,zero width
+327,-10,zero width
+327,0,zero width
+327,10,zero width
+327,20,zero width
+327,25,zero width
+328,-10,zero width
+328,0,zero width
+328,10,zero width
+328,20,zero width
+328,25,zero width
+331,-10,zero width
+331,0,zero width
+331,10,zero width
+331,20,zero width
+331,25,zero width
+331,30,zero width
+332,-10,zero width
+332,0,zero width
+332,10,zero width
+332,20,zero width
+332,25,zero width
+332,30,zero width
+333,-10,zero width
+333,0,zero width
+333,10,zero width
+333,20,zero width
+333,25,zero width
+333,30,zero width
+334,-10,zero width
+334,0,zero width
+334,10,zero width
+334,20,zero width
+334,25,zero width
+335,-10,zero width
+335,0,zero width
+335,10,zero width
+335,20,zero width
+340,0,zero width
+340,10,zero width
+340,20,zero width
+340,25,zero width
+341,0,zero width
+341,10,zero width
+341,20,zero width
+341,25,zero width
+342,0,zero width
+342,10,zero width
+342,20,zero width
+342,25,zero width
+343,0,zero width
+343,10,zero width
+343,20,zero width
+343,25,zero width
+344,0,zero width
+344,10,zero width
+344,20,zero width
+344,25,zero width
+345,0,zero width
+345,10,zero width
+345,20,zero width
+345,25,zero width
+361,30,zero width
+362,30,zero width
+363,0,zero width
+363,10,zero width
+363,20,zero width
+363,25,zero width
+364,0,zero width
+364,10,zero width
+364,20,zero width
+366,0,zero width
+366,10,zero width
+366,20,zero width
+366,25,zero width
+367,0,zero width
+367,10,zero width
+367,20,zero width
+368,0,zero width
+368,10,zero width
+368,20,zero width
+368,25,zero width
+369,0,zero width
+369,10,zero width
+369,20,zero width
+370,40,full common span
+370,50,full common span
+370,60,full common span
+371,10,full common span
+371,20,full common span
+371,25,full common span
+371,30,full common span
+371,40,full common span
+371,50,full common span
+371,60,full common span
+372,-10,full common span
+372,0,full common span
+372,10,full common span
+372,20,full common span
+372,25,full common span
+372,30,full common span
+372,40,full common span
+372,50,full common span
+372,60,full common span
+373,40,full common span
+373,50,full common span
+373,60,full common span
+390,0,full common span
+390,10,full common span
+390,20,full common span
+390,25,full common span
+390,30,full common span
+390,40,full common span
+390,50,full common span
+390,60,full common span
+392,20,full common span
+392,25,full common span
+392,30,full common span
+392,40,full common span
+392,50,full common span
+392,60,full common span
+393,20,full common span
+393,25,full common span
+393,30,full common span
+393,40,full common span
+393,50,full common span
+393,60,full common span
+394,10,full common span
+394,20,full common span
+394,25,full common span
+394,30,full common span
+394,40,full common span
+394,50,full common span
+394,60,full common span
+395,0,full common span
+395,10,full common span
+395,20,full common span
+395,25,full common span
+395,30,full common span
+395,40,full common span
+395,50,full common span
+395,60,full common span
+396,0,full common span
+396,10,full common span
+396,20,full common span
+396,25,full common span
+396,30,full common span
+396,40,full common span
+396,50,full common span
+396,60,full common span
+397,20,full common span
+397,25,full common span
+397,30,full common span
+397,40,full common span
+397,50,full common span
+397,60,full common span
+398,20,full common span
+398,25,full common span
+398,30,full common span
+398,40,full common span
+398,50,full common span
+398,60,full common span
+399,10,full common span
+399,20,full common span
+399,25,full common span
+399,30,full common span
+399,40,full common span
+399,50,full common span
+399,60,full common span
+401,20,full common span
+401,25,full common span
+401,30,full common span
+401,40,full common span
+401,50,full common span
+401,60,full common span
+402,20,full common span
+402,25,full common span
+402,30,full common span
+402,40,full common span
+402,50,full common span
+402,60,full common span
+403,10,full common span
+403,20,full common span
+403,25,full common span
+403,30,full common span
+403,40,full common span
+403,50,full common span
+403,60,full common span
+404,0,full common span
+404,10,full common span
+404,20,full common span
+404,25,full common span
+404,30,full common span
+404,40,full common span
+404,50,full common span
+404,60,full common span
+406,20,full common span
+406,25,full common span
+406,30,full common span
+406,40,full common span
+406,50,full common span
+406,60,full common span
+407,20,full common span
+407,25,full common span
+407,30,full common span
+407,40,full common span
+407,50,full common span
+407,60,full common span
+408,20,full common span
+408,25,full common span
+408,30,full common span
+408,40,full common span
+408,50,full common span
+408,60,full common span
+409,20,full common span
+409,25,full common span
+409,30,full common span
+409,40,full common span
+409,50,full common span
+409,60,full common span
+410,10,full common span
+410,20,full common span
+410,25,full common span
+410,30,full common span
+410,40,full common span
+410,50,full common span
+410,60,full common span
+412,30,full common span
+412,40,full common span
+412,50,full common span
+412,60,full common span
+417,20,full common span
+417,25,full common span
+417,30,full common span
+417,40,full common span
+417,50,full common span
+417,60,full common span
+418,20,full common span
+418,25,full common span
+418,30,full common span
+418,40,full common span
+418,50,full common span
+418,60,full common span
+421,-10,full common span
+421,0,full common span
+421,10,full common span
+421,20,full common span
+421,25,full common span
+421,30,full common span
+421,40,full common span
+421,50,full common span
+421,60,full common span
+424,30,full common span
+424,40,full common span
+424,50,full common span
+424,60,full common span
+427,30,full common span
+427,40,full common span
+427,50,full common span
+427,60,full common span
+428,30,full common span
+428,40,full common span
+428,50,full common span
+428,60,full common span
+429,30,full common span
+429,40,full common span
+429,50,full common span
+429,60,full common span
+432,30,full common span
+432,40,full common span
+432,50,full common span
+432,60,full common span
+433,30,full common span
+433,40,full common span
+433,50,full common span
+433,60,full common span
+438,20,full common span
+438,25,full common span
+438,30,full common span
+438,40,full common span
+438,50,full common span
+438,60,full common span
+439,20,full common span
+439,25,full common span
+439,30,full common span
+439,40,full common span
+439,50,full common span
+439,60,full common span
+442,-10,full common span
+442,0,full common span
+442,10,full common span
+442,20,full common span
+442,25,full common span
+442,30,full common span
+442,40,full common span
+442,50,full common span
+442,60,full common span
+462,20,full common span
+462,25,full common span
+462,30,full common span
+462,40,full common span
+462,50,full common span
+462,60,full common span
+463,20,full common span
+463,25,full common span
+463,30,full common span
+463,40,full common span
+463,50,full common span
+463,60,full common span
+466,-10,full common span
+466,0,full common span
+466,10,full common span
+466,20,full common span
+466,25,full common span
+466,30,full common span
+466,40,full common span
+466,50,full common span
+466,60,full common span
+469,20,full common span
+469,25,full common span
+469,30,full common span
+469,40,full common span
+469,50,full common span
+469,60,full common span
+472,20,full common span
+472,25,full common span
+472,30,full common span
+472,40,full common span
+472,50,full common span
+472,60,full common span
+473,20,full common span
+473,25,full common span
+473,30,full common span
+473,40,full common span
+473,50,full common span
+473,60,full common span
+477,20,full common span
+477,25,full common span
+477,30,full common span
+477,40,full common span
+477,50,full common span
+477,60,full common span
+478,20,full common span
+478,25,full common span
+478,30,full common span
+478,40,full common span
+478,50,full common span
+478,60,full common span
+486,-10,full common span
+486,0,full common span
+486,10,full common span
+486,20,full common span
+486,25,full common span
+486,30,full common span
+486,40,full common span
+486,50,full common span
+486,60,full common span
+510,-10,zero width
+510,40,full common span
+510,50,full common span
+510,60,full common span
+511,-10,zero width
+511,40,full common span
+511,50,full common span
+511,60,full common span
+512,40,full common span
+512,50,full common span
+512,60,full common span
+516,-10,zero width
+516,25,full common span
+516,30,full common span
+516,40,full common span
+516,50,full common span
+516,60,full common span
+517,-10,zero width
+517,20,full common span
+517,25,full common span
+517,30,full common span
+517,40,full common span
+517,50,full common span
+517,60,full common span
+518,25,full common span
+518,30,full common span
+518,40,full common span
+518,50,full common span
+518,60,full common span
+525,50,full common span
+525,60,full common span
+528,-10,full common span
+528,0,full common span
+528,10,full common span
+528,20,full common span
+528,25,full common span
+528,30,full common span
+528,40,full common span
+528,50,full common span
+528,60,full common span
+538,30,full common span
+538,40,full common span
+538,50,full common span
+538,60,full common span
+539,-10,zero width
+539,40,full common span
+539,50,full common span
+539,60,full common span
+540,25,full common span
+540,30,full common span
+540,40,full common span
+540,50,full common span
+540,60,full common span
+541,-10,zero width
+541,25,full common span
+541,30,full common span
+541,40,full common span
+541,50,full common span
+541,60,full common span
+544,30,full common span
+544,40,full common span
+544,50,full common span
+544,60,full common span
+545,25,full common span
+545,30,full common span
+545,40,full common span
+545,50,full common span
+545,60,full common span
+546,40,full common span
+546,50,full common span
+546,60,full common span
+547,30,full common span
+547,40,full common span
+547,50,full common span
+547,60,full common span
+548,30,full common span
+548,40,full common span
+548,50,full common span
+548,60,full common span
+552,30,full common span
+552,40,full common span
+552,50,full common span
+552,60,full common span
+553,40,full common span
+553,50,full common span
+553,60,full common span
+554,40,full common span
+554,50,full common span
+554,60,full common span
+557,40,full common span
+557,50,full common span
+557,60,full common span
+558,40,full common span
+558,50,full common span
+558,60,full common span
+559,25,full common span
+559,30,full common span
+559,40,full common span
+559,50,full common span
+559,60,full common span
+562,30,full common span
+562,40,full common span
+562,50,full common span
+562,60,full common span
+563,25,full common span
+563,30,full common span
+563,40,full common span
+563,50,full common span
+563,60,full common span
+566,30,full common span
+566,40,full common span
+566,50,full common span
+566,60,full common span
+567,25,full common span
+567,30,full common span
+567,40,full common span
+567,50,full common span
+567,60,full common span
+573,30,full common span
+573,40,full common span
+573,50,full common span
+573,60,full common span
+579,25,full common span
+579,30,full common span
+579,40,full common span
+579,50,full common span
+579,60,full common span
+580,20,full common span
+580,25,full common span
+580,30,full common span
+580,40,full common span
+580,50,full common span
+580,60,full common span
+581,25,full common span
+581,30,full common span
+581,40,full common span
+581,50,full common span
+581,60,full common span
+582,20,full common span
+582,25,full common span
+582,30,full common span
+582,40,full common span
+582,50,full common span
+582,60,full common span
+583,40,full common span
+583,50,full common span
+583,60,full common span
+584,20,full common span
+584,25,full common span
+584,30,full common span
+584,40,full common span
+584,50,full common span
+584,60,full common span
+585,25,full common span
+585,30,full common span
+585,40,full common span
+585,50,full common span
+585,60,full common span
+586,40,full common span
+586,50,full common span
+586,60,full common span
+587,0,full common span
+587,10,full common span
+587,20,full common span
+587,25,full common span
+587,30,full common span
+587,40,full common span
+587,50,full common span
+587,60,full common span
+588,25,full common span
+588,30,full common span
+588,40,full common span
+588,50,full common span
+588,60,full common span
+589,40,full common span
+589,50,full common span
+589,60,full common span
+590,40,full common span
+590,50,full common span
+590,60,full common span
+591,25,full common span
+591,30,full common span
+591,40,full common span
+591,50,full common span
+591,60,full common span
+592,0,full common span
+592,10,full common span
+592,20,full common span
+592,25,full common span
+592,30,full common span
+592,40,full common span
+592,50,full common span
+592,60,full common span
+605,60,full common span
+606,50,full common span
+606,60,full common span
+610,60,full common span
+620,20,full common span
+620,25,full common span
+620,30,full common span
+620,40,full common span
+620,50,full common span
+620,60,full common span
+621,40,full common span
+621,50,full common span
+621,60,full common span
+623,20,full common span
+623,25,full common span
+623,30,full common span
+623,40,full common span
+623,50,full common span
+623,60,full common span
+624,20,full common span
+624,25,full common span
+624,30,full common span
+624,40,full common span
+624,50,full common span
+624,60,full common span
+625,25,full common span
+625,30,full common span
+625,40,full common span
+625,50,full common span
+625,60,full common span
+626,40,full common span
+626,50,full common span
+626,60,full common span
+627,20,full common span
+627,25,full common span
+627,30,full common span
+627,40,full common span
+627,50,full common span
+627,60,full common span
+628,20,full common span
+628,25,full common span
+628,30,full common span
+628,40,full common span
+628,50,full common span
+628,60,full common span
+629,20,full common span
+629,25,full common span
+629,30,full common span
+629,40,full common span
+629,50,full common span
+629,60,full common span
+630,25,full common span
+630,30,full common span
+630,40,full common span
+630,50,full common span
+630,60,full common span
+631,40,full common span
+631,50,full common span
+631,60,full common span
+632,40,full common span
+632,50,full common span
+632,60,full common span
+633,40,full common span
+633,50,full common span
+633,60,full common span
+634,40,full common span
+634,50,full common span
+634,60,full common span
+635,20,full common span
+635,25,full common span
+635,30,full common span
+635,40,full common span
+635,50,full common span
+635,60,full common span
+636,20,full common span
+636,25,full common span
+636,30,full common span
+636,40,full common span
+636,50,full common span
+636,60,full common span
+637,25,full common span
+637,30,full common span
+637,40,full common span
+637,50,full common span
+637,60,full common span
+638,20,full common span
+638,25,full common span
+638,30,full common span
+638,40,full common span
+638,50,full common span
+638,60,full common span
+639,25,full common span
+639,30,full common span
+639,40,full common span
+639,50,full common span
+639,60,full common span
+640,25,full common span
+640,30,full common span
+640,40,full common span
+640,50,full common span
+640,60,full common span
+641,20,full common span
+641,25,full common span
+641,30,full common span
+641,40,full common span
+641,50,full common span
+641,60,full common span
+642,20,full common span
+642,25,full common span
+642,30,full common span
+642,40,full common span
+642,50,full common span
+642,60,full common span
+644,40,full common span
+644,50,full common span
+644,60,full common span
+645,20,full common span
+645,25,full common span
+645,30,full common span
+645,40,full common span
+645,50,full common span
+645,60,full common span
+646,25,full common span
+646,30,full common span
+646,40,full common span
+646,50,full common span
+646,60,full common span
+648,20,full common span
+648,25,full common span
+648,30,full common span
+648,40,full common span
+648,50,full common span
+648,60,full common span
+649,40,full common span
+649,50,full common span
+649,60,full common span
+651,25,full common span
+651,30,full common span
+651,40,full common span
+651,50,full common span
+651,60,full common span
+652,20,full common span
+652,25,full common span
+652,30,full common span
+652,40,full common span
+652,50,full common span
+652,60,full common span
+653,40,full common span
+653,50,full common span
+653,60,full common span
+655,25,full common span
+655,30,full common span
+655,40,full common span
+655,50,full common span
+655,60,full common span
+656,40,full common span
+656,50,full common span
+656,60,full common span
+657,20,full common span
+657,25,full common span
+657,30,full common span
+657,40,full common span
+657,50,full common span
+657,60,full common span
+658,25,full common span
+658,30,full common span
+658,40,full common span
+658,50,full common span
+658,60,full common span
+659,40,full common span
+659,50,full common span
+659,60,full common span
+660,40,full common span
+660,50,full common span
+660,60,full common span
+661,25,full common span
+661,30,full common span
+661,40,full common span
+661,50,full common span
+661,60,full common span
+662,30,full common span
+662,40,full common span
+662,50,full common span
+662,60,full common span
+669,20,full common span
+669,25,full common span
+669,30,full common span
+669,40,full common span
+669,50,full common span
+669,60,full common span
+671,20,full common span
+671,25,full common span
+671,30,full common span
+671,40,full common span
+671,50,full common span
+671,60,full common span
+673,10,full common span
+673,20,full common span
+673,25,full common span
+673,30,full common span
+673,40,full common span
+673,50,full common span
+673,60,full common span
+676,-10,zero width
+676,30,full common span
+676,40,full common span
+676,50,full common span
+676,60,full common span
+679,30,full common span
+679,40,full common span
+679,50,full common span
+679,60,full common span
+682,30,full common span
+682,40,full common span
+682,50,full common span
+682,60,full common span
+684,30,full common span
+684,40,full common span
+684,50,full common span
+684,60,full common span
+686,30,full common span
+686,40,full common span
+686,50,full common span
+686,60,full common span
+687,-10,zero width
+687,0,zero width
+687,30,full common span
+687,40,full common span
+687,50,full common span
+687,60,full common span
+694,-10,zero width
+694,20,full common span
+694,25,full common span
+694,30,full common span
+694,40,full common span
+694,50,full common span
+694,60,full common span
+696,-10,zero width
+696,20,full common span
+696,25,full common span
+696,30,full common span
+696,40,full common span
+696,50,full common span
+696,60,full common span
+698,10,full common span
+698,20,full common span
+698,25,full common span
+698,30,full common span
+698,40,full common span
+698,50,full common span
+698,60,full common span
+724,20,full common span
+724,25,full common span
+724,30,full common span
+724,40,full common span
+724,50,full common span
+724,60,full common span
+726,20,full common span
+726,25,full common span
+726,30,full common span
+726,40,full common span
+726,50,full common span
+726,60,full common span
+728,10,full common span
+728,20,full common span
+728,25,full common span
+728,30,full common span
+728,40,full common span
+728,50,full common span
+728,60,full common span
+746,20,full common span
+746,25,full common span
+746,30,full common span
+746,40,full common span
+746,50,full common span
+746,60,full common span
+748,20,full common span
+748,25,full common span
+748,30,full common span
+748,40,full common span
+748,50,full common span
+748,60,full common span
+749,-10,zero width
+749,0,zero width
+749,20,full common span
+749,25,full common span
+749,30,full common span
+749,40,full common span
+749,50,full common span
+749,60,full common span
+757,20,full common span
+757,25,full common span
+757,30,full common span
+757,40,full common span
+757,50,full common span
+757,60,full common span
+758,-10,zero width
+758,0,zero width
+758,20,full common span
+758,25,full common span
+758,30,full common span
+758,40,full common span
+758,50,full common span
+758,60,full common span
+763,10,full common span
+763,20,full common span
+763,25,full common span
+763,30,full common span
+763,40,full common span
+763,50,full common span
+763,60,full common span
+796,60,full common span
+797,50,full common span
+797,60,full common span
+798,60,full common span
+799,50,full common span
+799,60,full common span
+800,50,full common span
+800,60,full common span
+801,50,full common span
+801,60,full common span
+802,50,full common span
+802,60,full common span
+805,50,full common span
+805,60,full common span
+808,50,full common span
+808,60,full common span
+810,50,full common span
+810,60,full common span
+828,60,full common span
+830,60,full common span
+831,60,full common span
+832,60,full common span
+833,60,full common span
+834,60,full common span
+836,60,full common span
+839,60,full common span
+840,60,full common span
+843,60,full common span
+844,40,full common span
+844,50,full common span
+844,60,full common span
+847,40,full common span
+847,50,full common span
+847,60,full common span
+848,50,full common span
+848,60,full common span
+850,40,full common span
+850,50,full common span
+850,60,full common span
+853,40,full common span
+853,50,full common span
+853,60,full common span
+854,50,full common span
+854,60,full common span
+855,50,full common span
+855,60,full common span
+857,60,full common span
+858,60,full common span
+859,60,full common span
+860,60,full common span
+861,60,full common span
+863,60,full common span
+866,60,full common span
+867,60,full common span
+870,40,full common span
+870,50,full common span
+870,60,full common span
+871,40,full common span
+871,50,full common span
+871,60,full common span
+872,40,full common span
+872,50,full common span
+872,60,full common span
+873,50,full common span
+873,60,full common span
+875,40,full common span
+875,50,full common span
+875,60,full common span
+879,50,full common span
+879,60,full common span
+880,50,full common span
+880,60,full common span
+883,40,full common span
+883,50,full common span
+883,60,full common span
+884,50,full common span
+884,60,full common span
+886,40,full common span
+886,50,full common span
+886,60,full common span
+889,40,full common span
+889,50,full common span
+889,60,full common span
+890,50,full common span
+890,60,full common span
+891,50,full common span
+891,60,full common span
+893,40,full common span
+893,50,full common span
+893,60,full common span
+894,50,full common span
+894,60,full common span
+896,40,full common span
+896,50,full common span
+896,60,full common span
+899,40,full common span
+899,50,full common span
+899,60,full common span
+900,50,full common span
+900,60,full common span
+901,50,full common span
+901,60,full common span
+903,50,full common span
+903,60,full common span
+905,40,full common span
+905,50,full common span
+905,60,full common span
+908,40,full common span
+908,50,full common span
+908,60,full common span
+909,50,full common span
+909,60,full common span
+910,50,full common span
+910,60,full common span
+913,50,full common span
+913,60,full common span
+916,50,full common span
+916,60,full common span
+918,50,full common span
+918,60,full common span
+929,40,full common span
+929,50,full common span
+929,60,full common span
+930,50,full common span
+930,60,full common span
+931,50,full common span
+931,60,full common span
+942,50,full common span
+942,60,full common span
+943,50,full common span
+943,60,full common span
+945,50,full common span
+945,60,full common span
+954,10,full common span
+954,20,full common span
+954,25,full common span
+954,30,full common span
+954,40,full common span
+954,50,full common span
+954,60,full common span
+955,10,full common span
+955,20,full common span
+955,25,full common span
+955,30,full common span
+955,40,full common span
+955,50,full common span
+955,60,full common span
+956,10,full common span
+956,20,full common span
+956,25,full common span
+956,30,full common span
+956,40,full common span
+956,50,full common span
+956,60,full common span
+957,20,full common span
+957,25,full common span
+957,30,full common span
+957,40,full common span
+957,50,full common span
+957,60,full common span
+958,10,full common span
+958,20,full common span
+958,25,full common span
+958,30,full common span
+958,40,full common span
+958,50,full common span
+958,60,full common span
+961,20,full common span
+961,25,full common span
+961,30,full common span
+961,40,full common span
+961,50,full common span
+961,60,full common span
+962,20,full common span
+962,25,full common span
+962,30,full common span
+962,40,full common span
+962,50,full common span
+962,60,full common span
+963,0,full common span
+963,10,full common span
+963,20,full common span
+963,25,full common span
+963,30,full common span
+963,40,full common span
+963,50,full common span
+963,60,full common span
+964,0,full common span
+964,10,full common span
+964,20,full common span
+964,25,full common span
+964,30,full common span
+964,40,full common span
+964,50,full common span
+964,60,full common span
+965,20,full common span
+965,25,full common span
+965,30,full common span
+965,40,full common span
+965,50,full common span
+965,60,full common span
+966,0,full common span
+966,10,full common span
+966,20,full common span
+966,25,full common span
+966,30,full common span
+966,40,full common span
+966,50,full common span
+966,60,full common span
+967,20,full common span
+967,25,full common span
+967,30,full common span
+967,40,full common span
+967,50,full common span
+967,60,full common span
+977,40,full common span
+977,50,full common span
+977,60,full common span
+990,-10,zero width
+990,0,zero width
+990,10,zero width
+990,50,full common span
+990,60,full common span
+991,-10,zero width
+991,0,zero width
+991,10,zero width
+991,50,full common span
+991,60,full common span
+994,-10,zero width
+994,0,zero width
+994,10,zero width
+994,50,full common span
+994,60,full common span
+996,-10,zero width
+996,0,zero width
+996,10,zero width
+996,50,full common span
+996,60,full common span
+997,20,zero width
+997,50,full common span
+997,60,full common span
+998,-10,zero width
+998,0,zero width
+998,10,zero width
+998,50,full common span
+998,60,full common span
+999,-10,zero width
+999,0,zero width
+999,10,zero width
+999,20,zero width
+999,50,full common span
+999,60,full common span
+1000,50,full common span
+1000,60,full common span
+1002,20,zero width
+1002,50,full common span
+1002,60,full common span
+1003,-10,zero width
+1003,0,zero width
+1003,50,full common span
+1003,60,full common span
+1004,-10,zero width
+1004,0,zero width
+1004,10,zero width
+1004,50,full common span
+1004,60,full common span
+1005,50,full common span
+1005,60,full common span
+1007,50,full common span
+1007,60,full common span
+1009,-10,zero width
+1009,0,zero width
+1009,50,full common span
+1009,60,full common span
+1011,-10,zero width
+1011,0,zero width
+1011,50,full common span
+1011,60,full common span
+1012,-10,zero width
+1012,0,zero width
+1012,10,zero width
+1012,50,full common span
+1012,60,full common span
+1014,-10,zero width
+1014,0,zero width
+1014,50,full common span
+1014,60,full common span
+1016,50,full common span
+1016,60,full common span
+1018,20,zero width
+1018,25,zero width
+1018,30,zero width
+1018,40,zero width
+1018,50,zero width
+1019,20,zero width
+1019,25,zero width
+1019,30,zero width
+1019,40,zero width
+1019,50,zero width
+1020,20,zero width
+1020,25,zero width
+1020,30,zero width
+1020,40,zero width
+1020,50,zero width
+1021,20,zero width
+1021,25,zero width
+1021,30,zero width
+1021,40,zero width
+1022,10,zero width
+1022,20,zero width
+1022,25,zero width
+1022,30,zero width
+1022,40,zero width
+1022,50,zero width
+1023,20,zero width
+1023,25,zero width
+1023,30,zero width
+1023,40,zero width
+1023,50,zero width
+1024,0,zero width
+1024,10,zero width
+1024,20,zero width
+1024,25,zero width
+1024,30,zero width
+1024,40,zero width
+1024,50,zero width
+1025,20,zero width
+1025,25,zero width
+1025,30,zero width
+1025,40,zero width
+1025,50,zero width
+1027,20,zero width
+1027,25,zero width
+1027,30,zero width
+1027,40,zero width
+1027,50,zero width
+1028,0,zero width
+1028,10,zero width
+1028,20,zero width
+1028,25,zero width
+1028,30,zero width
+1028,40,zero width
+1028,50,zero width
+1031,25,zero width
+1031,30,zero width
+1031,40,zero width
+1031,50,zero width
+1032,40,zero width
+1033,10,zero width
+1033,20,zero width
+1033,25,zero width
+1033,30,zero width
+1033,40,zero width
+1033,50,zero width
+1034,40,zero width
+1034,50,zero width
+1035,0,zero width
+1035,10,zero width
+1035,20,zero width
+1035,25,zero width
+1035,30,zero width
+1035,40,zero width
+1035,50,zero width
+1036,40,zero width
+1036,50,zero width
+1038,40,zero width
+1038,50,zero width
+1039,0,zero width
+1039,10,zero width
+1039,20,zero width
+1039,25,zero width
+1039,30,zero width
+1039,40,zero width
+1039,50,zero width
+1041,25,zero width
+1041,30,zero width
+1041,40,zero width
+1041,50,zero width
+1042,40,zero width
+1043,10,zero width
+1043,20,zero width
+1043,25,zero width
+1043,30,zero width
+1043,40,zero width
+1043,50,zero width
+1044,40,zero width
+1044,50,zero width
+1045,0,zero width
+1045,10,zero width
+1045,20,zero width
+1045,25,zero width
+1045,30,zero width
+1045,40,zero width
+1045,50,zero width
+1046,40,zero width
+1046,50,zero width
+1048,40,zero width
+1048,50,zero width
+1049,0,zero width
+1049,10,zero width
+1049,20,zero width
+1049,25,zero width
+1049,30,zero width
+1049,40,zero width
+1049,50,zero width
+1059,25,zero width
+1059,30,zero width
+1059,40,zero width
+1060,10,zero width
+1060,20,zero width
+1060,25,zero width
+1060,30,zero width
+1060,40,zero width
+1060,50,zero width
+1061,25,zero width
+1061,30,zero width
+1061,40,zero width
+1061,50,zero width
+1062,0,zero width
+1062,10,zero width
+1062,20,zero width
+1062,25,zero width
+1062,30,zero width
+1062,40,zero width
+1062,50,zero width
+1063,25,zero width
+1063,30,zero width
+1063,40,zero width
+1063,50,zero width
+1065,25,zero width
+1065,30,zero width
+1065,40,zero width
+1065,50,zero width
+1066,0,zero width
+1066,10,zero width
+1066,20,zero width
+1066,25,zero width
+1066,30,zero width
+1066,40,zero width
+1066,50,zero width
+1067,10,zero width
+1067,20,zero width
+1067,25,zero width
+1067,30,zero width
+1067,40,zero width
+1069,0,zero width
+1069,10,zero width
+1069,20,zero width
+1069,25,zero width
+1069,30,zero width
+1069,40,zero width
+1073,0,zero width
+1073,10,zero width
+1073,20,zero width
+1073,25,zero width
+1073,30,zero width
+1073,40,zero width
+1074,10,zero width
+1074,20,zero width
+1074,25,zero width
+1074,30,zero width
+1074,40,zero width
+1074,50,zero width
+1075,0,zero width
+1075,10,zero width
+1075,20,zero width
+1075,25,zero width
+1075,30,zero width
+1075,40,zero width
+1075,50,zero width
+1076,10,zero width
+1076,20,zero width
+1076,25,zero width
+1076,30,zero width
+1076,40,zero width
+1076,50,zero width
+1078,10,zero width
+1078,20,zero width
+1078,25,zero width
+1078,30,zero width
+1078,40,zero width
+1078,50,zero width
+1079,0,zero width
+1079,10,zero width
+1079,20,zero width
+1079,25,zero width
+1079,30,zero width
+1079,40,zero width
+1079,50,zero width
+1080,0,zero width
+1080,10,zero width
+1080,20,zero width
+1080,25,zero width
+1080,30,zero width
+1080,40,zero width
+1080,50,zero width
+1083,50,zero width
+1084,0,zero width
+1084,10,zero width
+1084,20,zero width
+1084,25,zero width
+1084,30,zero width
+1084,40,zero width
+1084,50,zero width
+1085,0,zero width
+1085,10,zero width
+1085,20,zero width
+1085,25,zero width
+1085,30,zero width
+1085,40,zero width
+1085,50,zero width
+1087,0,zero width
+1087,10,zero width
+1087,20,zero width
+1087,25,zero width
+1087,30,zero width
+1087,40,zero width
+1087,50,zero width
+1090,50,zero width
+1091,0,zero width
+1091,10,zero width
+1091,20,zero width
+1091,25,zero width
+1091,30,zero width
+1091,40,zero width
+1091,50,zero width
+1094,0,zero width
+1094,10,zero width
+1094,20,zero width
+1094,25,zero width
+1094,30,zero width
+1094,40,zero width
+1094,50,zero width
+1114,-10,zero width
+1114,0,zero width
+1114,10,zero width
+1114,20,zero width
+1114,25,zero width
+1114,30,zero width
+1120,-10,zero width
+1120,0,zero width
+1120,10,zero width
+1120,20,zero width
+1120,25,zero width
+1120,30,zero width
+1121,-10,zero width
+1121,0,zero width
+1121,10,zero width
+1121,20,zero width
+1121,25,zero width
+1121,30,zero width
+1124,-10,zero width
+1124,0,zero width
+1124,10,zero width
+1124,20,zero width
+1124,25,zero width
+1124,30,zero width
+1126,-10,zero width
+1126,0,zero width
+1126,10,zero width
+1126,20,zero width
+1126,25,zero width
+1126,30,zero width
+1128,-10,zero width
+1128,0,zero width
+1128,10,zero width
+1128,20,zero width
+1128,25,zero width
+1128,30,zero width
+1128,40,zero width
+1129,-10,zero width
+1129,0,zero width
+1129,10,zero width
+1129,20,zero width
+1129,25,zero width
+1129,30,zero width
+1129,40,zero width
+1130,0,zero width
+1130,10,zero width
+1130,20,zero width
+1130,25,zero width
+1130,30,zero width
+1132,20,zero width
+1132,25,zero width
+1132,30,zero width
+1132,40,zero width
+1135,0,zero width
+1135,10,zero width
+1135,20,zero width
+1135,25,zero width
+1135,30,zero width
+1149,-10,zero width
+1149,0,zero width
+1149,10,zero width
+1149,20,zero width
+1149,25,zero width
+1149,30,zero width
+1151,-10,zero width
+1151,0,zero width
+1151,10,zero width
+1151,20,zero width
+1151,25,zero width
+1151,30,zero width
+1154,-10,zero width
+1154,0,zero width
+1154,10,zero width
+1154,20,zero width
+1154,25,zero width
+1154,30,zero width
+1164,-10,zero width
+1164,0,zero width
+1164,10,zero width
+1164,20,zero width
+1164,25,zero width
+1164,30,zero width
+1166,-10,zero width
+1166,0,zero width
+1166,10,zero width
+1166,20,zero width
+1166,25,zero width
+1166,30,zero width
+1166,40,zero width
+1169,-10,zero width
+1169,0,zero width
+1169,10,zero width
+1169,20,zero width
+1169,25,zero width
+1169,30,zero width
+1170,-10,zero width
+1170,0,zero width
+1170,10,zero width
+1170,20,zero width
+1170,25,zero width
+1170,30,zero width
+1172,-10,zero width
+1172,0,zero width
+1172,10,zero width
+1172,20,zero width
+1172,25,zero width
+1172,30,zero width
+1172,40,zero width
+1175,-10,zero width
+1175,0,zero width
+1175,10,zero width
+1175,20,zero width
+1175,25,zero width
+1175,30,zero width
+1177,0,zero width
+1177,10,zero width
+1177,20,zero width
+1177,25,zero width
+1177,30,zero width
+1187,0,zero width
+1187,10,zero width
+1187,20,zero width
+1187,25,zero width
+1187,30,zero width
+1194,20,full common span
+1194,25,full common span
+1194,30,full common span
+1194,40,full common span
+1194,50,full common span
+1194,60,full common span
+1195,20,full common span
+1195,25,full common span
+1195,30,full common span
+1195,40,full common span
+1195,50,full common span
+1195,60,full common span
+1196,20,full common span
+1196,25,full common span
+1196,30,full common span
+1196,40,full common span
+1196,50,full common span
+1196,60,full common span
+1197,20,full common span
+1197,25,full common span
+1197,30,full common span
+1197,40,full common span
+1197,50,full common span
+1197,60,full common span
+1198,20,full common span
+1198,25,full common span
+1198,30,full common span
+1198,40,full common span
+1198,50,full common span
+1198,60,full common span
+1200,-10,zero width
+1200,0,zero width
+1200,10,zero width
+1201,-10,zero width
+1201,0,zero width
+1201,10,zero width
+1203,-10,zero width
+1203,0,zero width
+1203,10,zero width
+1203,20,zero width
+1203,25,zero width
+1203,30,zero width
+1203,40,zero width
+1203,50,zero width
+1205,-10,zero width
+1205,0,zero width
+1205,10,zero width
+1205,20,zero width
+1205,25,zero width
+1205,30,zero width
+1205,40,zero width
+1206,-10,zero width
+1206,0,zero width
+1206,10,zero width
+1206,20,zero width
+1206,25,zero width
+1206,30,zero width
+1206,40,zero width
+1206,50,zero width
+1206,60,zero width
+1207,-10,zero width
+1207,0,zero width
+1207,10,zero width
+1207,20,zero width
+1207,25,zero width
+1207,30,zero width
+1207,40,zero width
+1207,50,zero width
+1208,40,full common span
+1208,50,full common span
+1208,60,full common span
+1213,20,full common span
+1213,25,full common span
+1213,30,full common span
+1213,40,full common span
+1213,50,full common span
+1213,60,full common span
+1214,0,full common span
+1214,10,full common span
+1214,20,full common span
+1214,25,full common span
+1214,30,full common span
+1214,40,full common span
+1214,50,full common span
+1214,60,full common span
+1215,20,full common span
+1215,25,full common span
+1215,30,full common span
+1215,40,full common span
+1215,50,full common span
+1215,60,full common span
+1216,30,full common span
+1216,40,full common span
+1216,50,full common span
+1216,60,full common span
+1218,30,full common span
+1218,40,full common span
+1218,50,full common span
+1218,60,full common span
+1219,50,full common span
+1219,60,full common span
+1220,-10,zero width
+1220,0,zero width
+1220,30,full common span
+1220,40,full common span
+1220,50,full common span
+1220,60,full common span
+1221,60,full common span
+1223,30,full common span
+1223,40,full common span
+1223,50,full common span
+1223,60,full common span
+1224,50,full common span
+1224,60,full common span
+1225,-10,zero width
+1225,0,zero width
+1225,30,full common span
+1225,40,full common span
+1225,50,full common span
+1225,60,full common span
+1226,60,full common span
+1231,50,full common span
+1231,60,full common span
+1232,-10,zero width
+1232,0,zero width
+1232,30,full common span
+1232,40,full common span
+1232,50,full common span
+1232,60,full common span
+1233,60,full common span
+1234,-10,zero width
+1234,0,zero width
+1234,50,full common span
+1234,60,full common span
+1235,60,full common span
+1236,-10,zero width
+1236,0,zero width
+1236,60,full common span
+1246,10,full common span
+1246,20,full common span
+1246,25,full common span
+1246,30,full common span
+1246,40,full common span
+1246,50,full common span
+1246,60,full common span
+1256,0,full common span
+1256,10,full common span
+1256,20,full common span
+1256,25,full common span
+1256,30,full common span
+1256,40,full common span
+1256,50,full common span
+1256,60,full common span
+1265,10,full common span
+1265,20,full common span
+1265,25,full common span
+1265,30,full common span
+1265,40,full common span
+1265,50,full common span
+1265,60,full common span
+1273,10,full common span
+1273,20,full common span
+1273,25,full common span
+1273,30,full common span
+1273,40,full common span
+1273,50,full common span
+1273,60,full common span
+1286,10,full common span
+1286,20,full common span
+1286,25,full common span
+1286,30,full common span
+1286,40,full common span
+1286,50,full common span
+1286,60,full common span
+1291,10,full common span
+1291,20,full common span
+1291,25,full common span
+1291,30,full common span
+1291,40,full common span
+1291,50,full common span
+1291,60,full common span
+1297,10,full common span
+1297,20,full common span
+1297,25,full common span
+1297,30,full common span
+1297,40,full common span
+1297,50,full common span
+1297,60,full common span
+1298,10,full common span
+1298,20,full common span
+1298,25,full common span
+1298,30,full common span
+1298,40,full common span
+1298,50,full common span
+1298,60,full common span
+1299,0,full common span
+1299,10,full common span
+1299,20,full common span
+1299,25,full common span
+1299,30,full common span
+1299,40,full common span
+1299,50,full common span
+1299,60,full common span
+1307,10,full common span
+1307,20,full common span
+1307,25,full common span
+1307,30,full common span
+1307,40,full common span
+1307,50,full common span
+1307,60,full common span
+1310,10,full common span
+1310,20,full common span
+1310,25,full common span
+1310,30,full common span
+1310,40,full common span
+1310,50,full common span
+1310,60,full common span
+1311,10,full common span
+1311,20,full common span
+1311,25,full common span
+1311,30,full common span
+1311,40,full common span
+1311,50,full common span
+1311,60,full common span
+1313,-10,zero width
+1313,0,zero width
+1313,10,zero width
+1313,20,zero width
+1313,50,full common span
+1313,60,full common span
+1314,20,zero width
+1314,25,zero width
+1314,60,full common span
+1318,60,full common span
+1320,-10,zero width
+1320,0,zero width
+1320,10,zero width
+1320,20,zero width
+1320,50,full common span
+1320,60,full common span
+1324,-10,zero width
+1324,0,zero width
+1324,10,zero width
+1324,50,full common span
+1324,60,full common span
+1325,-10,zero width
+1325,0,zero width
+1325,10,zero width
+1325,20,zero width
+1325,50,full common span
+1325,60,full common span
+1329,20,zero width
+1329,25,zero width
+1329,60,full common span
+1330,20,zero width
+1330,25,zero width
+1330,60,full common span
+1340,60,full common span
+1353,-10,zero width
+1353,0,zero width
+1353,10,zero width
+1353,20,zero width
+1353,25,zero width
+1353,30,zero width
+1364,-10,zero width
+1364,0,zero width
+1364,10,zero width
+1364,20,zero width
+1364,25,zero width
+1366,-10,zero width
+1366,0,zero width
+1366,10,zero width
+1366,20,zero width
+1366,25,zero width
+1366,30,zero width
+1367,-10,zero width
+1367,0,zero width
+1367,10,zero width
+1367,20,zero width
+1367,25,zero width
+1367,30,zero width
+1367,40,zero width
+1370,-10,zero width
+1370,0,zero width
+1370,10,zero width
+1371,-10,zero width
+1371,0,zero width
+1371,10,zero width
+1371,20,zero width
+1371,25,zero width
+1371,30,zero width
+1371,40,zero width
+1383,-10,zero width
+1421,10,full common span
+1421,20,full common span
+1421,25,full common span
+1421,30,full common span
+1421,40,full common span
+1421,50,full common span
+1421,60,full common span
+1422,20,full common span
+1422,25,full common span
+1422,30,full common span
+1422,40,full common span
+1422,50,full common span
+1422,60,full common span
+1426,10,full common span
+1426,20,full common span
+1426,25,full common span
+1426,30,full common span
+1426,40,full common span
+1426,50,full common span
+1426,60,full common span
+1428,10,full common span
+1428,20,full common span
+1428,25,full common span
+1428,30,full common span
+1428,40,full common span
+1428,50,full common span
+1428,60,full common span
+1429,10,full common span
+1429,20,full common span
+1429,25,full common span
+1429,30,full common span
+1429,40,full common span
+1429,50,full common span
+1429,60,full common span
+1433,0,full common span
+1433,10,full common span
+1433,20,full common span
+1433,25,full common span
+1433,30,full common span
+1433,40,full common span
+1433,50,full common span
+1433,60,full common span
+1434,0,full common span
+1434,10,full common span
+1434,20,full common span
+1434,25,full common span
+1434,30,full common span
+1434,40,full common span
+1434,50,full common span
+1434,60,full common span
+1435,20,full common span
+1435,25,full common span
+1435,30,full common span
+1435,40,full common span
+1435,50,full common span
+1435,60,full common span
+1438,0,full common span
+1438,10,full common span
+1438,20,full common span
+1438,25,full common span
+1438,30,full common span
+1438,40,full common span
+1438,50,full common span
+1438,60,full common span
+1439,20,full common span
+1439,25,full common span
+1439,30,full common span
+1439,40,full common span
+1439,50,full common span
+1439,60,full common span
+1440,10,full common span
+1440,20,full common span
+1440,25,full common span
+1440,30,full common span
+1440,40,full common span
+1440,50,full common span
+1440,60,full common span
+1441,10,full common span
+1441,20,full common span
+1441,25,full common span
+1441,30,full common span
+1441,40,full common span
+1441,50,full common span
+1441,60,full common span
+1443,10,full common span
+1443,20,full common span
+1443,25,full common span
+1443,30,full common span
+1443,40,full common span
+1443,50,full common span
+1443,60,full common span
+1444,20,full common span
+1444,25,full common span
+1444,30,full common span
+1444,40,full common span
+1444,50,full common span
+1444,60,full common span
+1445,10,full common span
+1445,20,full common span
+1445,25,full common span
+1445,30,full common span
+1445,40,full common span
+1445,50,full common span
+1445,60,full common span
+1447,20,full common span
+1447,25,full common span
+1447,30,full common span
+1447,40,full common span
+1447,50,full common span
+1447,60,full common span
+1450,10,full common span
+1450,20,full common span
+1450,25,full common span
+1450,30,full common span
+1450,40,full common span
+1450,50,full common span
+1450,60,full common span
+1452,10,full common span
+1452,20,full common span
+1452,25,full common span
+1452,30,full common span
+1452,40,full common span
+1452,50,full common span
+1452,60,full common span
+1457,25,full common span
+1457,30,full common span
+1457,40,full common span
+1457,50,full common span
+1457,60,full common span
+1458,10,full common span
+1458,20,full common span
+1458,25,full common span
+1458,30,full common span
+1458,40,full common span
+1458,50,full common span
+1458,60,full common span
+1459,25,full common span
+1459,30,full common span
+1459,40,full common span
+1459,50,full common span
+1459,60,full common span
+1460,-10,zero width
+1460,0,zero width
+1460,10,zero width
+1460,20,zero width
+1460,50,full common span
+1460,60,full common span
+1461,20,zero width
+1461,25,zero width
+1461,30,zero width
+1461,50,full common span
+1461,60,full common span
+1462,60,full common span
+1463,50,full common span
+1463,60,full common span
+1466,60,full common span
+1467,-10,zero width
+1467,0,zero width
+1467,10,zero width
+1467,50,full common span
+1467,60,full common span
+1468,-10,zero width
+1468,0,zero width
+1468,10,zero width
+1468,20,zero width
+1468,60,full common span
+1469,-10,zero width
+1469,0,zero width
+1469,10,zero width
+1469,20,zero width
+1469,50,full common span
+1469,60,full common span
+1472,-10,zero width
+1472,0,zero width
+1472,10,zero width
+1472,20,zero width
+1472,60,full common span
+1473,20,zero width
+1473,25,zero width
+1473,30,zero width
+1473,60,full common span
+1474,20,zero width
+1474,25,zero width
+1474,30,zero width
+1474,50,full common span
+1474,60,full common span
+1477,20,zero width
+1477,25,zero width
+1477,30,zero width
+1477,60,full common span
+1478,60,full common span
+1484,60,full common span
+1488,50,full common span
+1488,60,full common span
+1495,50,full common span
+1495,60,full common span
+1498,50,full common span
+1498,60,full common span
+1499,50,full common span
+1499,60,full common span
+1500,50,full common span
+1500,60,full common span
+1569,40,full common span
+1569,50,full common span
+1569,60,full common span
+1573,10,full common span
+1573,20,full common span
+1573,25,full common span
+1573,30,full common span
+1573,40,full common span
+1573,50,full common span
+1573,60,full common span
+1574,10,full common span
+1574,20,full common span
+1574,25,full common span
+1574,30,full common span
+1574,40,full common span
+1574,50,full common span
+1574,60,full common span
+1575,10,full common span
+1575,20,full common span
+1575,25,full common span
+1575,30,full common span
+1575,40,full common span
+1575,50,full common span
+1575,60,full common span
+1576,10,full common span
+1576,20,full common span
+1576,25,full common span
+1576,30,full common span
+1576,40,full common span
+1576,50,full common span
+1576,60,full common span
+1577,20,full common span
+1577,25,full common span
+1577,30,full common span
+1577,40,full common span
+1577,50,full common span
+1577,60,full common span
+1580,-10,full common span
+1580,0,full common span
+1580,10,full common span
+1580,20,full common span
+1580,25,full common span
+1580,30,full common span
+1580,40,full common span
+1580,50,full common span
+1580,60,full common span
+1581,-10,full common span
+1581,0,full common span
+1581,10,full common span
+1581,20,full common span
+1581,25,full common span
+1581,30,full common span
+1581,40,full common span
+1581,50,full common span
+1581,60,full common span
+1582,20,full common span
+1582,25,full common span
+1582,30,full common span
+1582,40,full common span
+1582,50,full common span
+1582,60,full common span
+1583,20,full common span
+1583,25,full common span
+1583,30,full common span
+1583,40,full common span
+1583,50,full common span
+1583,60,full common span
+1584,-10,full common span
+1584,0,full common span
+1584,10,full common span
+1584,20,full common span
+1584,25,full common span
+1584,30,full common span
+1584,40,full common span
+1584,50,full common span
+1584,60,full common span
+1585,20,full common span
+1585,25,full common span
+1585,30,full common span
+1585,40,full common span
+1585,50,full common span
+1585,60,full common span
+1586,20,full common span
+1586,25,full common span
+1586,30,full common span
+1586,40,full common span
+1586,50,full common span
+1586,60,full common span
+1587,20,full common span
+1587,25,full common span
+1587,30,full common span
+1587,40,full common span
+1587,50,full common span
+1587,60,full common span
+1590,20,full common span
+1590,25,full common span
+1590,30,full common span
+1590,40,full common span
+1590,50,full common span
+1590,60,full common span
+1593,0,full common span
+1593,10,full common span
+1593,20,full common span
+1593,25,full common span
+1593,30,full common span
+1593,40,full common span
+1593,50,full common span
+1593,60,full common span
+1602,-10,zero width
+1602,25,full common span
+1602,30,full common span
+1602,40,full common span
+1602,50,full common span
+1602,60,full common span
+1603,-10,zero width
+1603,25,full common span
+1603,30,full common span
+1603,40,full common span
+1603,50,full common span
+1603,60,full common span
+1604,-10,zero width
+1604,25,full common span
+1604,30,full common span
+1604,40,full common span
+1604,50,full common span
+1604,60,full common span
+1605,-10,zero width
+1605,25,full common span
+1605,30,full common span
+1605,40,full common span
+1605,50,full common span
+1605,60,full common span
+1606,25,full common span
+1606,30,full common span
+1606,40,full common span
+1606,50,full common span
+1606,60,full common span
+1607,-10,zero width
+1611,-10,zero width
+1611,0,zero width
+1617,-10,zero width
+1617,0,zero width
+1632,-10,zero width
+1632,0,zero width
+1632,10,zero width
+1658,-10,full common span
+1658,0,full common span
+1658,10,full common span
+1658,20,full common span
+1658,25,full common span
+1658,30,full common span
+1658,40,full common span
+1658,50,full common span
+1658,60,full common span
+1660,-10,full common span
+1660,0,full common span
+1660,10,full common span
+1660,20,full common span
+1660,25,full common span
+1660,30,full common span
+1660,40,full common span
+1660,50,full common span
+1660,60,full common span
+1698,50,full common span
+1698,60,full common span
+1701,40,zero width
+1713,50,full common span
+1713,60,full common span
+1714,25,full common span
+1714,30,full common span
+1714,40,full common span
+1714,50,full common span
+1714,60,full common span
+1716,20,full common span
+1716,25,full common span
+1716,30,full common span
+1716,40,full common span
+1716,50,full common span
+1716,60,full common span
+1717,10,full common span
+1717,20,full common span
+1717,25,full common span
+1717,30,full common span
+1717,40,full common span
+1717,50,full common span
+1717,60,full common span
+1718,0,full common span
+1718,10,full common span
+1718,20,full common span
+1718,25,full common span
+1718,30,full common span
+1718,40,full common span
+1718,50,full common span
+1718,60,full common span
+1719,20,full common span
+1719,25,full common span
+1719,30,full common span
+1719,40,full common span
+1719,50,full common span
+1719,60,full common span
+1720,20,full common span
+1720,25,full common span
+1720,30,full common span
+1720,40,full common span
+1720,50,full common span
+1720,60,full common span
+1721,10,full common span
+1721,20,full common span
+1721,25,full common span
+1721,30,full common span
+1721,40,full common span
+1721,50,full common span
+1721,60,full common span
+1722,40,full common span
+1722,50,full common span
+1722,60,full common span
+1732,0,full common span
+1732,10,full common span
+1732,20,full common span
+1732,25,full common span
+1732,30,full common span
+1732,40,full common span
+1732,50,full common span
+1732,60,full common span
+1733,0,full common span
+1733,10,full common span
+1733,20,full common span
+1733,25,full common span
+1733,30,full common span
+1733,40,full common span
+1733,50,full common span
+1733,60,full common span
+1735,-10,zero width
+1735,0,zero width
+1735,10,zero width
+1735,40,full common span
+1735,50,full common span
+1735,60,full common span
+1736,-10,zero width
+1736,0,zero width
+1736,40,full common span
+1736,50,full common span
+1736,60,full common span
+1737,0,zero width
+1737,10,zero width
+1737,40,full common span
+1737,50,full common span
+1737,60,full common span
+1739,20,full common span
+1739,25,full common span
+1739,30,full common span
+1739,40,full common span
+1739,50,full common span
+1739,60,full common span
+1740,40,full common span
+1740,50,full common span
+1740,60,full common span
+1752,0,full common span
+1752,10,full common span
+1752,20,full common span
+1752,25,full common span
+1752,30,full common span
+1752,40,full common span
+1752,50,full common span
+1752,60,full common span
+1754,20,full common span
+1754,25,full common span
+1754,30,full common span
+1754,40,full common span
+1754,50,full common span
+1754,60,full common span
+1755,10,full common span
+1755,20,full common span
+1755,25,full common span
+1755,30,full common span
+1755,40,full common span
+1755,50,full common span
+1755,60,full common span
+1756,0,full common span
+1756,10,full common span
+1756,20,full common span
+1756,25,full common span
+1756,30,full common span
+1756,40,full common span
+1756,50,full common span
+1756,60,full common span
+1757,0,full common span
+1757,10,full common span
+1757,20,full common span
+1757,25,full common span
+1757,30,full common span
+1757,40,full common span
+1757,50,full common span
+1757,60,full common span
+1758,20,full common span
+1758,25,full common span
+1758,30,full common span
+1758,40,full common span
+1758,50,full common span
+1758,60,full common span
+1759,10,full common span
+1759,20,full common span
+1759,25,full common span
+1759,30,full common span
+1759,40,full common span
+1759,50,full common span
+1759,60,full common span
+1761,20,full common span
+1761,25,full common span
+1761,30,full common span
+1761,40,full common span
+1761,50,full common span
+1761,60,full common span
+1762,10,full common span
+1762,20,full common span
+1762,25,full common span
+1762,30,full common span
+1762,40,full common span
+1762,50,full common span
+1762,60,full common span
+1763,0,full common span
+1763,10,full common span
+1763,20,full common span
+1763,25,full common span
+1763,30,full common span
+1763,40,full common span
+1763,50,full common span
+1763,60,full common span
+1764,20,full common span
+1764,25,full common span
+1764,30,full common span
+1764,40,full common span
+1764,50,full common span
+1764,60,full common span
+1765,20,full common span
+1765,25,full common span
+1765,30,full common span
+1765,40,full common span
+1765,50,full common span
+1765,60,full common span
+1766,10,full common span
+1766,20,full common span
+1766,25,full common span
+1766,30,full common span
+1766,40,full common span
+1766,50,full common span
+1766,60,full common span

@@ -1,5 +1,26 @@
 # Molecular eutectic design
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25740773.svg)](https://doi.org/10.5281/zenodo.25740773)
+
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.5.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25740773
+
+## Current statistical replay
+
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these eight commands from the repository root.
+
+    python p292/replay.py
+    python p294/replay_checks.py
+    python p294/solvent.py
+    python p298/limits.py
+    python p298/replay.py
+    python p298/verify_tables.py
+    python p299/paired_replay.py
+    python p300/replay.py
+
+Version 1.5.0 adds a threshold-free paired analysis across temperature regimes and a solvent-contrast check for phenolic O-methylation. [Definitions and provenance](p300/README.md). See NOTICE.md. Derived-data checks do not refit activity models or reproduce primary laboratory measurements. Earlier instructions below describe prior releases.
+
+## Version 1.4.0
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25738157.svg)](https://doi.org/10.5281/zenodo.25738157)
 
 Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.4.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25738157

@@ -28,3 +28,7 @@ The p294 additions contain author analysis scripts, processed comparisons and ca
 ## Version 1.4.0
 
 The p298 folder contains derived structural and formulation comparisons and statistical replay. The same research reproduction terms apply. See [data dictionary and correction history](p298/README.md).
+
+## Version 1.5.0
+
+The p299 folder adds a derived classification of ties and paired statistical checks. The p300 folder provides derived log contrasts, calculated bounds, provenance and analysis code. See [source links](p300/README.md). These additions follow the same research reproduction terms. No article, raw measurement table, restricted model resource or new license to third-party content is included.
