@@ -60,3 +60,7 @@ The new scripts, bounds and endpoint summaries follow the research reproduction 
 ## Version 1.13.0
 
 The project terms apply to the added analysis code and original derived checks. The adapted measurement inputs in independent_checks.py retain the terms of their sources. See p319/README.md for titles, authors, tables, rounding and other changes. Araya-Sibaja et al. https://doi.org/10.3390/pharmaceutics11030112 (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/), Ganbavale et al. https://doi.org/10.5194/acp-14-9993-2014 (CC BY 3.0 https://creativecommons.org/licenses/by/3.0/), and numerical fusion references from NIST SRD 69 https://doi.org/10.18434/T4D303. No endorsement is implied. No article PDFs are distributed.
+
+## Version 1.14.0
+
+The project terms cover the original code and derived sensitivity results. Sources of numerical parameters and the scope of each comparison are listed in p321/README.md. The published thermophysical constants used for these calculations remain attributable to their respective authors. NIST SRD 69 and ThermoML are cited as numerical references. No new literature tables, copyrighted figures, article PDFs or software weights are redistributed. Existing source-specific conditions remain in force.
