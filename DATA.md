@@ -44,3 +44,6 @@ The additional analysis scripts and derived contrasts in p308 and the stratified
 
 ## Version 1.8.0 additions
 The project terms apply to the new analysis code. The BigSolDB 2.2 derivatives in p310/contrasts.csv and p310/features.csv retain CC BY 4.0. See [attribution, source DOIs and modifications](p310/README.md). The other additions give author calculations or source identifiers. Original publications, unprocessed measurements and third-party software are excluded.
+
+## Additions in version 1.9.0
+The project terms apply to the new analysis and plotting code and to the derived window evaluations. The saturation-derived tables in p311 and p312, including molecular descriptors and study identifiers derived from BigSolDB 2.2, retain CC BY 4.0. See p310/README.md, p311/README.md and p312/README.md for source links, attribution, changes and limitations. No original publication tables, unpublished measurements, model weights or journal PDFs are included in these additions.
