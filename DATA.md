@@ -34,3 +34,7 @@ Files in updated/ are checked against their own SHA256SUMS. The legacy Figure 5 
 - P181abs stores four-state root predictions and measured mole-fraction differences. A is fixed, B changes to C. same=1 means the saturating species remains fixed. H, S and U denote HANNA, COSMO-SAC and modified UNIFAC 2.0. src0 and src1 identify fusion sources. P181stress varies the reference inputs. The scenarios reuse measurements.
 - sources.csv links the directed branch comparisons to their papers. Direct uses matching temperatures. Expanded includes interpolated data and overlaps direct. P181transfer uses reference observations, separate from absolute prediction. P183 files report the model-specific and matched statistics, the 50 °C comparison and the three nitrile series. The predictions do not certify miscibility.
 - The P184 archive starts from derived endpoints. It does not distribute source property compilations or reconstruct upstream quantum calculations and learned models.
+
+## Version 1.4.0
+
+The p298 folder contains derived structural and formulation comparisons and statistical replay. The same research reproduction terms apply. See [data dictionary and correction history](p298/README.md).

@@ -24,3 +24,7 @@ The P184 subset contains computed shifts, equilibrium-model predictions, compara
 ## v1.3.0
 
 The p294 additions contain author analysis scripts, processed comparisons and calculated contrasts only. See p294/README.txt for source attribution, identifiers and limitations. The original research reproduction terms above continue to apply. This version excludes third-party publication files and raw measurement tables.
+
+## Version 1.4.0
+
+The p298 folder contains derived structural and formulation comparisons and statistical replay. The same research reproduction terms apply. See [data dictionary and correction history](p298/README.md).

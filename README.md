@@ -1,5 +1,19 @@
 # Molecular eutectic design
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25738157.svg)](https://doi.org/10.5281/zenodo.25738157)
+
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.4.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25738157
+
+**v1.4.0** corrects the structural screen and adds the 801-task formulation checks. Start with the pinned requirements and run the following in addition to the three commands below.
+
+    python p298/limits.py
+    python p298/replay.py
+    python p298/verify_tables.py
+
+See [correction, inputs and scope](p298/README.md). For current manuscript statistics use p292, p294 and p298 as described here. The top-level scripts and updated/ retain historical results only.
+
+## Previous version
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724765.svg)](https://doi.org/10.5281/zenodo.25724765)
 
 Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25724765
