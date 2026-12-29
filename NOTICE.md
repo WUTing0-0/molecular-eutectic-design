@@ -39,3 +39,6 @@ The additions in p306 contain author analyses and processed comparisons. The res
 
 ## Version 1.7.0 additions
 The additional analysis scripts and derived contrasts in p308 and the stratified checks in the root follow the existing terms above. See p308/README.md for provenance. Source papers, raw curves, parameter files and third-party software are excluded. Cite the underlying measurements by DOI.
+
+## Version 1.8.0 additions
+The project terms apply to the new analysis code. The BigSolDB 2.2 derivatives in p310/contrasts.csv and p310/features.csv retain CC BY 4.0. See [attribution, source DOIs and modifications](p310/README.md). The other additions give author calculations or source identifiers. Original publications, unprocessed measurements and third-party software are excluded.

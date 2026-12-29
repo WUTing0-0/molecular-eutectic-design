@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746768.svg)](https://doi.org/10.5281/zenodo.25746768)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25748610.svg)](https://doi.org/10.5281/zenodo.25748610)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.7.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25746768
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.8.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25748610
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these sixteen commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these twenty commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -24,6 +24,12 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p306/mechanism.py
     python paired_checks.py
     python p308/replay.py
+    python verify_series.py
+    python p309_checks.py
+    python p310/recheck.py
+    python p310/activity.py
+
+Version 1.8.0 adds overlap and sensitivity checks, cinnamate contrasts, and separate tests of solvent dependence using 1,434 solute pairs at saturation and chromatographic data at infinite dilution. See [source notes and optional reconstructions](p310/README.md).
 
 Version 1.7.0 adds stratified checks of published boundary estimates and independent tests of solvent effects at saturation and at infinite dilution. See [definitions and primary source keys](p308/README.md).
 
