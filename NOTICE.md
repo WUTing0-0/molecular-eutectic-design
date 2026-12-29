@@ -55,3 +55,8 @@ The project terms cover the new analysis code, derived displacement estimates, b
 ## Version 1.12.0
 
 The new scripts, bounds and endpoint summaries follow the research reproduction terms above. The tables contain derived comparisons, component identifiers and model outcomes. The numerical inputs were already summarized in p292 and p315. Source DOIs are given in Fig4C.csv and p315/source_index.csv. Graphical abstract limits are interpolations of Abranches et al., https://doi.org/10.1021/acs.jpcb.0c02386. No publication PDFs, original phase tables, third-party model parameters or weights are included. BigSolDB 2.2 derivatives retain their attribution and license. No change to the terms of earlier versions is intended.
+
+
+## Version 1.13.0
+
+The project terms apply to the added analysis code and original derived checks. The adapted measurement inputs in independent_checks.py retain the terms of their sources. See p319/README.md for titles, authors, tables, rounding and other changes. Araya-Sibaja et al. https://doi.org/10.3390/pharmaceutics11030112 (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/), Ganbavale et al. https://doi.org/10.5194/acp-14-9993-2014 (CC BY 3.0 https://creativecommons.org/licenses/by/3.0/), and numerical fusion references from NIST SRD 69 https://doi.org/10.18434/T4D303. No endorsement is implied. No article PDFs are distributed.
