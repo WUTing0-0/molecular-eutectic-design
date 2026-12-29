@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25740773.svg)](https://doi.org/10.5281/zenodo.25740773)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25745141.svg)](https://doi.org/10.5281/zenodo.25745141)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.5.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25740773
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.6.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25745141
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these eight commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these fourteen commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -16,6 +16,14 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p298/verify_tables.py
     python p299/paired_replay.py
     python p300/replay.py
+    python p306/containment.py
+    python p306/saturation_extension/check.py
+    python p306/extension/replay.py
+    python p306/review305/replay.py
+    python p306/review305/crossgrid.py
+    python p306/mechanism.py
+
+Version 1.6.0 adds a solvent test that requires no fusion enthalpy, source-overlap checks, interval containment, saturation contrasts and temperature-dependent ranking diagnostics. See [reproduction notes and attribution](p306/README.md). The BigSolDB-derived portions retain CC BY 4.0.
 
 Version 1.5.0 adds a threshold-free paired analysis across temperature regimes and a solvent-contrast check for phenolic O-methylation. [Definitions and provenance](p300/README.md). See NOTICE.md. Derived-data checks do not refit activity models or reproduce primary laboratory measurements. Earlier instructions below describe prior releases.
 

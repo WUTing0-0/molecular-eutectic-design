@@ -32,3 +32,7 @@ The p298 folder contains derived structural and formulation comparisons and stat
 ## Version 1.5.0
 
 The p299 folder adds a derived classification of ties and paired statistical checks. The p300 folder provides derived log contrasts, calculated bounds, provenance and analysis code. See [source links](p300/README.md). These additions follow the same research reproduction terms. No article, raw measurement table, restricted model resource or new license to third-party content is included.
+
+## Version 1.6.0
+
+The additions in p306 contain author analyses and processed comparisons. The research reproduction terms above apply to the author materials. The BigSolDB-derived portions of p306/extension/data.csv and p306/xrd.csv retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [source attribution, modifications and scope](p306/README.md). No publication PDF, raw experimental table, or model weights are included.
