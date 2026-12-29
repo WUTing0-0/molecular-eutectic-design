@@ -50,3 +50,6 @@ The project terms apply to the new analysis and plotting code and to the derived
 
 ## Additions in version 1.10.0
 The project notice covers the P313 and P314 scripts and original derived analyses. See p314/README.md and the row-level DOI columns for the sources and transformations. The new files omit original measurement tables, journal PDFs, protected parameter files and model weights. The pre-existing third-party attributions and terms are unchanged.
+
+## Additions in version 1.11.0
+The project terms cover the new analysis code, derived displacement estimates, bracket tests and sign diagnostics. See p315/README.md, p315/source_index.csv, p316/README.md and p316/omitted_sources.csv for provenance, changes and exclusions. Earlier third-party terms and attributions are unchanged. No journal PDFs, original measurement tables, proprietary parameters or model weights are added.

@@ -9,8 +9,10 @@ assert np.allclose(x.r,x.S+x.q)
 assert np.allclose(np.sign(x.dL),-np.sign(x.r))
 def labels(z):
  z=z.copy()
- z['rein']=z.S*z.q>0
- z['tie']=abs(z.S*z.q)<1e-10
+ assert np.isfinite(z[['S','q']]).all().all()
+ z['tie']=(abs(z.S)<=1e-9)|(abs(z.q)<=1e-9)
+ z['rein']=(z.S*z.q>0)&~z.tie
+ z['opposed']=(z.S*z.q<0)&~z.tie
  for col,s in [('offset',0),('bounds',1),('heat',2)]:
   lo=z.S if s==0 else z.Smin-(z.cp if s==2 else 0)
   hi=z.S if s==0 else z.Smax+(z.cp if s==2 else 0)
@@ -44,7 +46,9 @@ s=pd.read_csv(base/'p292/states.csv')
 o=s[s.side=='L'].merge(orig,on=['id','temp'])
 cs=(o.u10-o.u00+o.u11-o.u01)/2
 cl=o.u11-o.u00-cs
-o['match']=(cs*cl>0)==o.rein
+o['decidable']=(abs(cs)>1e-9)&(abs(cl)>1e-9)&~o.tie
+assert o.decidable.sum()==113
+o['match']=o.decidable&((cs*cl>0)==o.rein)
 print('log vs composition classification',o.groupby('model').match.agg(['size','sum']).to_dict(),o.groupby(['id','temp']).match.all().sum())
 # Four distinct liquidus curves. Fixed B,C,T and publication. Never compare two solvents from different papers here.
 ds=[]
@@ -52,7 +56,7 @@ for (src,B,C,t),g in b[b.same].groupby(['doi1','B','C','temp']):
  for (_,a),(_,p) in itertools.combinations(g.sort_values('fixed').iterrows(),2):
   if a.fixed==p.fixed:continue
   assert abs(a.S-p.S)<1e-9
-  ds.append(dict(doi=src,B=B,C=C,temp=t,A=a.fixed,D=p.fixed,dr=p.r-a.r,lo=p.rmin-a.rmax,hi=p.rmax-a.rmin,switch=a.rein!=p.rein))
+  ds.append(dict(doi=src,B=B,C=C,temp=t,A=a.fixed,D=p.fixed,dr=p.r-a.r,lo=p.rmin-a.rmax,hi=p.rmax-a.rmin,switch=(a.rein and p.opposed) or (a.opposed and p.rein)))
 ds=pd.DataFrame(ds)
 if len(ds):
  z=med(ds,['doi','A','D','B','C'])
@@ -65,10 +69,10 @@ assert (len(e),e.id.nunique(),len(b),b.id.nunique())==(737,110,631,78)
 assert np.all(x.rmin.dropna()<=x.rmax.dropna())
 assert np.all((x.S>=x.Smin)&(x.S<=x.Smax))
 assert len(set(e.key)&set(b.key))==2
-assert (len(o),o.groupby(['id','temp']).match.all().sum())==(114,7)
+assert (len(o),o.groupby(['id','temp']).match.all().sum())==(114,6)
 z=med(b)
 assert (sum(z.rein),sum(z.same),sum(z.bounds),sum(z.heat))==(17,25,21,16)
-assert not z.loc[z.bounds,'rein'].any()
+assert z.loc[z.bounds,'opposed'].all()
 
 # Exclude entire studies mentioning peritectic transitions or competing xylenol solids.
 flag='10.1016/j.molliq.2022.120582|10.1021/je060146z'

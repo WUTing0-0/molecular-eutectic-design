@@ -1,4 +1,4 @@
-"""Cross-checks for the text. Run from the extracted v1.10.0 folder or supply its path as argument."""
+"""Cross-checks for the text. Run from the extracted v1.11.0 folder or supply its path as argument."""
 import numpy as np,pandas as pd, sys
 from pathlib import Path
 base=Path(sys.argv[1]) if len(sys.argv)>1 else Path('.')
@@ -18,6 +18,7 @@ s=read('p292/states.csv')
 s=s[s.side=='L'].copy()
 # |Cs| > |Cl| iff (Cs+Cl)(Cs-Cl) > 0
 s['dominance']=(s.u11-s.u00)*(s.u10-s.u01)>0
+assert s.dominance.eq((s.u10-s.u00+s.u11-s.u01).abs()>(s.u01-s.u00+s.u11-s.u10).abs()+2e-9).all()
 assert s.groupby(['id','temp']).model.nunique().eq(3).all()
 print('Solid contribution larger',s.groupby('model').dominance.sum().to_dict())
 dom=s.groupby(['id','temp']).dominance.all()

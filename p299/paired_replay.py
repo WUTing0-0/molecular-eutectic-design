@@ -1,4 +1,4 @@
-"""python paired_replay.py path/to/p292/windows.csv (v1.4.0 input, v1.5.0 replay)
+"""python paired_replay.py path/to/p292/windows.csv (v1.11.0 or later, width ties at 1e-9)
 Run beside tie_status.csv, a derived description of tied intersections."""
 import sys
 from pathlib import Path
@@ -7,7 +7,7 @@ import numpy as np
 root=Path(__file__).resolve().parent
 w=pd.read_csv(sys.argv[1] if len(sys.argv)>1 else root.parent/'p292/windows.csv')
 assert len(w)==13617 and not w.duplicated(['id','temp']).any()
-assert ((w.lowerScore==50)==(w.obs==0)).all()
+assert ((w.lowerScore==50)==(w.obs.abs()<=1e-9)).all()
 w['advantage']=w.obs.abs()*(w.lowerScore/50-1)
 w=w[w.zone_all.isin(['between','above'])].copy()
 def matched(a):

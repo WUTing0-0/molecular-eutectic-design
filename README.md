@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25752681.svg)](https://doi.org/10.5281/zenodo.25752681)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754223.svg)](https://doi.org/10.5281/zenodo.25754223)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.10.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25752681
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.11.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25754223
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these twenty-eight commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these thirty commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -36,6 +36,10 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p312/verify.py
     python p313/manuscript_check.py
     python p314/replay.py
+    python p315/paired_review.py
+    python p316/audit.py
+
+Version 1.11.0 adds [branch sensitivity checks](p315/README.md) and [sign and source audits](p316/README.md). A zero term makes one cross-scale classification indeterminate. The three models agree with the inferred signs in 6 of 37 classifiable contrasts. Correcting 699 floating-point ties leaves the reported temperature comparison unchanged. See the individual protocols for inputs and limits.
 
 Version 1.10.0 adds the manuscript audit and a test of both liquidus limits before and after replacement. See the [paired-branch protocol and sources](p314/README.md). The temperature grids are repeated measurements on the same systems. The nominal signs and the sensitivity tests answer different questions.
 
