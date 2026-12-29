@@ -38,3 +38,6 @@ Files in updated/ are checked against their own SHA256SUMS. The legacy Figure 5 
 ## Version 1.4.0
 
 The p298 folder contains derived structural and formulation comparisons and statistical replay. The same research reproduction terms apply. See [data dictionary and correction history](p298/README.md).
+
+## Version 1.7.0 additions
+The additional analysis scripts and derived contrasts in p308 and the stratified checks in the root follow the existing terms above. See p308/README.md for provenance. Source papers, raw curves, parameter files and third-party software are excluded. Cite the underlying measurements by DOI.

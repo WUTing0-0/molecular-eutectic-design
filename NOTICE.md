@@ -36,3 +36,6 @@ The p299 folder adds a derived classification of ties and paired statistical che
 ## Version 1.6.0
 
 The additions in p306 contain author analyses and processed comparisons. The research reproduction terms above apply to the author materials. The BigSolDB-derived portions of p306/extension/data.csv and p306/xrd.csv retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [source attribution, modifications and scope](p306/README.md). No publication PDF, raw experimental table, or model weights are included.
+
+## Version 1.7.0 additions
+The additional analysis scripts and derived contrasts in p308 and the stratified checks in the root follow the existing terms above. See p308/README.md for provenance. Source papers, raw curves, parameter files and third-party software are excluded. Cite the underlying measurements by DOI.

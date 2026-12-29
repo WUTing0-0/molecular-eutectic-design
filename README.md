@@ -1,12 +1,12 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25745141.svg)](https://doi.org/10.5281/zenodo.25745141)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746768.svg)](https://doi.org/10.5281/zenodo.25746768)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.6.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25745141
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.7.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25746768
 
 ## Current statistical replay
 
-Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these fourteen commands from the repository root.
+Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these sixteen commands from the repository root.
 
     python p292/replay.py
     python p294/replay_checks.py
@@ -22,6 +22,10 @@ Use Python with assertions enabled. Install requirements.txt in a clean environm
     python p306/review305/replay.py
     python p306/review305/crossgrid.py
     python p306/mechanism.py
+    python paired_checks.py
+    python p308/replay.py
+
+Version 1.7.0 adds stratified checks of published boundary estimates and independent tests of solvent effects at saturation and at infinite dilution. See [definitions and primary source keys](p308/README.md).
 
 Version 1.6.0 adds a solvent test that requires no fusion enthalpy, source-overlap checks, interval containment, saturation contrasts and temperature-dependent ranking diagnostics. See [reproduction notes and attribution](p306/README.md). The BigSolDB-derived portions retain CC BY 4.0.
 
