@@ -1,10 +1,14 @@
 # Molecular eutectic design
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25764667.svg)](https://doi.org/10.5281/zenodo.25764667)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25826761.svg)](https://doi.org/10.5281/zenodo.25826761)
 
-Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.15.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25764667
+Wu, T. (2026). *Molecular eutectic design: Molecular partner selection and liquid-range analysis* (v1.16.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25826761
 
-## Current statistical replay
+## Current release
+
+Run python -m pip install -r requirements.txt and python p394/replay.py from the extracted root. See [p394](p394/README.md) for the 60,336-state replay, boundary checks, plotting dependencies and exclusions. This is a statistical archive of derived decisions, not a raw-data release or an end-to-end model distribution. The older analyses below retain their original cohorts and figure numbering.
+
+## Prior statistical replay (v1.15.0)
 
 Use Python with assertions enabled. Install requirements.txt in a clean environment. Run these 41 commands from the repository root.
 
